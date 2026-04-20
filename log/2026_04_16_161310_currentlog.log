@@ -1,0 +1,190 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Infra\blsm\src\BLSM_CallOuts.c
+Compiling Infra\stubs\src\Stubs.c
+Compiling Ecu\EcuM\src\EcuMgt.c
+b"Infra\\blsm\\src\\BLSM_CallOuts.c: In function 'Fbl_BLSM_InitOne':
+Infra\\blsm\\src\\BLSM_CallOuts.c:91:2: warning: implicit declaration of function 'SBC_Fbl_Init' [-Wimplicit-function-declaration]
+  SBC_Fbl_Init();
+  ^
+Infra\\blsm\\src\\BLSM_CallOuts.c:91:2: warning: nested extern declaration of 'SBC_Fbl_Init' [-Wnested-externs]
+"
+Compiling Ecu\Os\src\Os_Tasks.c
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Dio_Lcfg.c
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Dma_PBcfg.c
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Port_PBcfg.c
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Spi_PBcfg.c
+b''
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Can\src\Can_17_McmCan.c
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Dio\src\Dio.c
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Dma\src\Dma.c
+b"Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:2484:5: error: called object is not a function or function pointer
+     ((uint8)PORT_PIN_IN | PORT_PIN_IN_NO_PULL | PORT_PIN_MODE_GPIO)/* MISRA2012_RULE_10_3_JUSTIFICATION: The port IOCR registers has the
+     ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:2491:5: error: called object is not a function or function pointer
+     ((uint8)PORT_PIN_OUT | PORT_PIN_OUT_PUSHPULL | PORT_PIN_MODE_ALT5)/* MISRA2012_RULE_10_3_JUSTIFICATION: The port IOCR registers has the
+     ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:2516:7: error: 'PORT_PIN_LEVEL_LOWPORT_PIN_LEVEL_LOW' undeclared here (not in a function)
+       PORT_PIN_LEVEL_LOWPORT_PIN_LEVEL_LOW,/* Pin 12 */
+       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:2540:7: error: called object is not a function or function pointer
+       (PORT_PIN_PAD_LEVEL_DEFAULT|FAST_PORT_PIN_DEFAULT_DRIVER)(PORT_INPUT_LEVEL_CMOS_AUTOMOTIVE|PORT_PIN_PAD_STRENGTH_DEFAULT),/*Pin13*/
+       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:68:13: note: in definition of macro 'Portx_lPdrConfig2'
+   ((uint32)(Pd13) << (uint32)20) | ((uint32)(Pd12) << (uint32)16) |              \\
+             ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:2539:7: error: called object is not a function or function pointer
+       (PORT_INPUT_LEVEL_CMOS_AUTOMOTIVE|PORT_PIN_PAD_STRENGTH_DEFAULT)(PORT_INPUT_LEVEL_CMOS_AUTOMOTIVE|PORT_PIN_PAD_STRENGTH_DEFAULT),/*Pin12*/
+       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:68:46: note: in definition of macro 'Portx_lPdrConfig2'
+   ((uint32)(Pd13) << (uint32)20) | ((uint32)(Pd12) << (uint32)16) |              \\
+                                              ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:2557:5: error: 'PORT_PIN_MODE_NOT_CHANGEABLEPORT_PIN_MODE_NOT_CHANGEABLE' undeclared here (not in a function)
+     PORT_PIN_MODE_NOT_CHANGEABLEPORT_PIN_MODE_NOT_CHANGEABLE,/* Pin 12 */
+     ^
+In file included from output\\inc/Port.h:1:0,
+                 from Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:43:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:151:47: error: called object is not a function or function pointer
+ #define  PORT_PIN_DIRECTION_NOT_CHANGEABLE    (0x00U)
+                                               ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:2577:7: note: in expansion of macro 'PORT_PIN_DIRECTION_NOT_CHANGEABLE'
+       PORT_PIN_DIRECTION_NOT_CHANGEABLE PORT_PIN_DIRECTION_NOT_CHANGEABLE ,/* Pin 12 */
+       ^
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:151:47: error: called object is not a function or function pointer
+ #define  PORT_PIN_DIRECTION_NOT_CHANGEABLE    (0x00U)
+                                               ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:2578:7: note: in expansion of macro 'PORT_PIN_DIRECTION_NOT_CHANGEABLE'
+       PORT_PIN_DIRECTION_NOT_CHANGEABLE PORT_PIN_DIRECTION_NOT_CHANGEABLE ,/* Pin 13 */
+       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:2626:7: error: called object is not a function or function pointer
+       ((uint8)PORT_PIN_IN | PORT_PIN_IN_NO_PULL | PORT_PIN_MODE_GPIO)((uint8)PORT_PIN_IN | PORT_PIN_IN_NO_PULL | PORT_PIN_MODE_GPIO),/*Pin12*/
+       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:2630:7: error: called object is not a function or function pointer
+       ((uint8)PORT_PIN_OUT | PORT_PIN_OUT_PUSHPULL | PORT_PIN_MODE_ALT5)((uint8)PORT_PIN_IN | PORT_PIN_IN_NO_PULL | PORT_PIN_MODE_GPIO),/*Pin13*/
+       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:2650:7: error: 'PORT_PIN_EMERGENCY_STOP_DISABLEPORT_PIN_EMERGENCY_STOP_DISABLE' undeclared here (not in a function)
+       PORT_PIN_EMERGENCY_STOP_DISABLEPORT_PIN_EMERGENCY_STOP_DISABLE,/* Pin 12 */
+       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:2851:3: warning: missing initializer for field 'ModeChangeControl' of 'Port_n_ConfigType' [-Wmissing-field-initializers]
+   },
+   ^
+In file included from output\\inc/Port.h:1:0,
+                 from Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:43:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:272:23: note: 'ModeChangeControl' declared here
+   Port_n_PinType      ModeChangeControl;
+                       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:3069:3: warning: missing initializer for field 'ModeChangeControl' of 'Port_n_ConfigType' [-Wmissing-field-initializers]
+   },
+   ^
+In file included from output\\inc/Port.h:1:0,
+                 from Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:43:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:272:23: note: 'ModeChangeControl' declared here
+   Port_n_PinType      ModeChangeControl;
+                       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:3263:3: warning: missing initializer for field 'ModeChangeControl' of 'Port_n_ConfigType' [-Wmissing-field-initializers]
+   },
+   ^
+In file included from output\\inc/Port.h:1:0,
+                 from Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:43:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:272:23: note: 'ModeChangeControl' declared here
+   Port_n_PinType      ModeChangeControl;
+                       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:3505:3: warning: missing initializer for field 'ModeChangeControl' of 'Port_n_ConfigType' [-Wmissing-field-initializers]
+   },
+   ^
+In file included from output\\inc/Port.h:1:0,
+                 from Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:43:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:272:23: note: 'ModeChangeControl' declared here
+   Port_n_PinType      ModeChangeControl;
+                       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:3747:3: warning: missing initializer for field 'ModeChangeControl' of 'Port_n_ConfigType' [-Wmissing-field-initializers]
+   },
+   ^
+In file included from output\\inc/Port.h:1:0,
+                 from Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:43:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:272:23: note: 'ModeChangeControl' declared here
+   Port_n_PinType      ModeChangeControl;
+                       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:3899:3: warning: missing initializer for field 'ModeChangeControl' of 'Port_n_ConfigType' [-Wmissing-field-initializers]
+   },
+   ^
+In file included from output\\inc/Port.h:1:0,
+                 from Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:43:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:272:23: note: 'ModeChangeControl' declared here
+   Port_n_PinType      ModeChangeControl;
+                       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:4141:3: warning: missing initializer for field 'ModeChangeControl' of 'Port_n_ConfigType' [-Wmissing-field-initializers]
+   },
+   ^
+In file included from output\\inc/Port.h:1:0,
+                 from Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:43:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:272:23: note: 'ModeChangeControl' declared here
+   Port_n_PinType      ModeChangeControl;
+                       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:4383:3: warning: missing initializer for field 'ModeChangeControl' of 'Port_n_ConfigType' [-Wmissing-field-initializers]
+   },
+   ^
+In file included from output\\inc/Port.h:1:0,
+                 from Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:43:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:272:23: note: 'ModeChangeControl' declared here
+   Port_n_PinType      ModeChangeControl;
+                       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:4577:3: warning: missing initializer for field 'ModeChangeControl' of 'Port_n_ConfigType' [-Wmissing-field-initializers]
+   },
+   ^
+In file included from output\\inc/Port.h:1:0,
+                 from Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:43:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:272:23: note: 'ModeChangeControl' declared here
+   Port_n_PinType      ModeChangeControl;
+                       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:4819:3: warning: missing initializer for field 'ModeChangeControl' of 'Port_n_ConfigType' [-Wmissing-field-initializers]
+   },
+   ^
+In file included from output\\inc/Port.h:1:0,
+                 from Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:43:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:272:23: note: 'ModeChangeControl' declared here
+   Port_n_PinType      ModeChangeControl;
+                       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:4995:3: warning: missing initializer for field 'ModeChangeControl' of 'Port_n_ConfigType' [-Wmissing-field-initializers]
+   },
+   ^
+In file included from output\\inc/Port.h:1:0,
+                 from Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:43:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:272:23: note: 'ModeChangeControl' declared here
+   Port_n_PinType      ModeChangeControl;
+                       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:5237:3: warning: missing initializer for field 'ModeChangeControl' of 'Port_n_ConfigType' [-Wmissing-field-initializers]
+   },
+   ^
+In file included from output\\inc/Port.h:1:0,
+                 from Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:43:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:272:23: note: 'ModeChangeControl' declared here
+   Port_n_PinType      ModeChangeControl;
+                       ^
+Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:5437:3: warning: missing initializer for field 'ModeChangeControl' of 'Port_n_ConfigType' [-Wmissing-field-initializers]
+   },
+   ^
+In file included from output\\inc/Port.h:1:0,
+                 from Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:43:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Port\\inc\\Port.h:272:23: note: 'ModeChangeControl' declared here
+   Port_n_PinType      ModeChangeControl;
+                       ^
+"
+===================
+None
+===================
+scons: *** [output\objs\Ecu\Platform\tc38x\MCAL_Gen\Port_PBcfg.o] Error 1
+b''
+b''
+b''
+b"Ecu\\Os\\src\\Os_Tasks.c: In function 'OsTask_1ms':
+Ecu\\Os\\src\\Os_Tasks.c:97:5: warning: implicit declaration of function 'Fls_17_Dmu_MainFunction' [-Wimplicit-function-declaration]
+     Fls_MainFunction(); 
+     ^
+Ecu\\Os\\src\\Os_Tasks.c:97:5: warning: nested extern declaration of 'Fls_17_Dmu_MainFunction' [-Wnested-externs]
+"
+b''
+b''
+b''
+scons: building terminated because of errors.

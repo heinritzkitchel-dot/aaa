@@ -1,0 +1,51 @@
+<HSM>
+    <!-- Configured signature scheme to be applied for verification of all three artifacts.
+         It might have the value "RSA_PSS_2048" or "ECDSA_SECP256" -->
+    <SIGNATURE_SCHEME>RSA_PSS_2048</SIGNATURE_SCHEME>
+    <BLOCK>
+    <!-- HSM Configuration Area -->
+        <SECTION_NAME>HSM_CONFIG</SECTION_NAME>
+        <BLOCK_ADR>0x80000000</BLOCK_ADR>
+        <BLOCK_LEN>0x4000</BLOCK_LEN>
+        <PROLOGUE_LEN>0x100</PROLOGUE_LEN>
+    </BLOCK>
+    <BLOCK>
+    <!-- HSM Bootloader -->
+        <SECTION_NAME>HSM_BOOT</SECTION_NAME>
+        <BLOCK_ADR>0x80004000</BLOCK_ADR>
+        <BLOCK_LEN>0x5920</BLOCK_LEN> <!-- incl. version and CMAC -->
+        <SIGNATURE_ADR>0x80009920</SIGNATURE_ADR>
+        <PUBLIC_KEY_ADR>0x80009062</PUBLIC_KEY_ADR>
+    </BLOCK>
+    <BLOCK>
+    <!-- HSM Core -->
+        <SECTION_NAME>HSM_CORE</SECTION_NAME>
+        <BLOCK_ADR>0x80009b00</BLOCK_ADR>
+        <BLOCK_LEN>0x1e2f0</BLOCK_LEN> <!-- incl. version and CMAC -->
+        <SIGNATURE_ADR>0x80027df0</SIGNATURE_ADR>
+    </BLOCK>
+    <BLOCK>
+    <!-- HSM Custom epilog -->
+        <SECTION_NAME>HSM_CUSTOM_EPILOG</SECTION_NAME>
+        <HASH_SCHEME>SHA2_256</HASH_SCHEME>
+        <BLOCK_ADR>0x80027f00</BLOCK_ADR>
+        <BLOCK_LEN>0x100</BLOCK_LEN> <!-- custom epilog length -->
+        <HASH_ADR>0x80027d78</HASH_ADR> <!-- address of the custom epilog reference hash -->
+    </BLOCK>
+    <BLOCK>
+    <!-- HSM Core hash -->
+        <SECTION_NAME>HSM_CORE_HASH</SECTION_NAME>
+        <HASH_SCHEME>SHA2_256</HASH_SCHEME>
+        <BLOCK_ADR>0x80009b00</BLOCK_ADR>
+        <BLOCK_LEN>0x1e2c0</BLOCK_LEN> <!--hsm core hash length -->
+        <HASH_ADR>0x80027dc0</HASH_ADR> <!-- address of the hsm core hash -->
+    </BLOCK>
+    <BLOCK>
+    <!-- HSM Core cmac -->
+        <SECTION_NAME>HSM_CMAC_HASH</SECTION_NAME>
+        <CMAC_SCHEME>CMAC_AES128</CMAC_SCHEME>
+        <BLOCK_ADR>0x80009b00</BLOCK_ADR>
+        <BLOCK_LEN>0x1e2e0</BLOCK_LEN> <!-- hsm core cmac length -->
+        <CMAC_ADR>0x80027de0</CMAC_ADR> <!-- address of the hsm core cmac -->
+    </BLOCK>
+</HSM>

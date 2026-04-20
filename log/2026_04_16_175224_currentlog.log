@@ -1,0 +1,17 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Infra\blsm\src\BLSM_CallOuts.c
+b"Infra\\blsm\\src\\BLSM_CallOuts.c: In function 'Fbl_BLSM_InitOne':
+Infra\\blsm\\src\\BLSM_CallOuts.c:91:2: warning: implicit declaration of function 'SBC_Fbl_Init' [-Wimplicit-function-declaration]
+  SBC_Fbl_Init();
+  ^
+Infra\\blsm\\src\\BLSM_CallOuts.c:91:2: warning: nested extern declaration of 'SBC_Fbl_Init' [-Wnested-externs]
+"
+Linking output\D_HDU260_PBL.elf...
+b"d:/hightec/toolchains/tricore/v4.9.4.1/bin/../lib/gcc/tricore/4.9.4/../../../../tricore/bin/ld.exe:Ecu\\Platform\\link\\SAIC_HIGHTEC_PBL.ld:343: warning: memory region `dsram0_Noinit_Area' not declared
+"
+Dumping output\D_HDU260_PBL.elf to output\D_HDU260_PBL.hex
+Dumping output\D_HDU260_PBL.elf to output\D_HDU260_PBL.s19
+b''
+b''
+scons: done building targets.

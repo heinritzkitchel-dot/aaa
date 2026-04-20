@@ -1,0 +1,32 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Bootloader\progm\src\FBL_ProgM.c
+Compiling Bootloader\sleepm\src\BSW_Trcv1145.c
+Compiling Bootloader\sleepm\src\Sleep_Main.c
+Compiling Bsw\source\CanIf\src\CanIf_Prv.c
+Compiling Bsw\source\CanIf\src\CanIf_Prv_Buffer.c
+Compiling Bsw\source\CanIf\src\CanIf_Rb_Apis.c
+Compiling Bsw\source\CanIf\src\CanIf_ReadNotifStatus.c
+Compiling Bsw\source\CanIf\src\CanIf_ReadRxPduData.c
+b'Bootloader\\sleepm\\src\\BSW_Trcv1145.c:41:21: fatal error: BSW_CAN.h: No such file or directory
+ #include "BSW_CAN.h"
+                     ^
+compilation terminated.
+'
+===================
+None
+===================
+scons: *** [output\objs\Bootloader\sleepm\BSW_Trcv1145.o] Error 1
+b''
+b"Bootloader\\sleepm\\src\\Sleep_Main.c: In function 'Sleep_defaultsession_MonitorMainFunction':
+Bootloader\\sleepm\\src\\Sleep_Main.c:207:17: warning: implicit declaration of function 'CAN_TrcvSleepReq' [-Wimplicit-function-declaration]
+                 CAN_TrcvSleepReq();
+                 ^
+Bootloader\\sleepm\\src\\Sleep_Main.c:207:17: warning: nested extern declaration of 'CAN_TrcvSleepReq' [-Wnested-externs]
+"
+b''
+b''
+b''
+b''
+b''
+scons: building terminated because of errors.

@@ -1,0 +1,133 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Bootloader\sleepm\src\BSW_Trcv1145.c
+Compiling Bsw\source\CanIf\src\CanIf_Wakeup.c
+Compiling Bsw\source\CanIf\src\CanIf_XCore.c
+Compiling Bsw\source\CanSM\src\CanSM_CheckTransceiverWakeFlagIndication.c
+Compiling Bsw\source\CanSM\src\CanSM_ClearTrcvWufFlagIndication.c
+Compiling Bsw\source\CanSM\src\CanSM_ConfirmPnAvailability.c
+Compiling Bsw\source\CanSM\src\CanSM_ControllerBusoff.c
+Compiling Bsw\source\CanSM\src\CanSM_ControllerModeIndication.c
+b'In file included from output\\inc/BSW_Trcv1145.h:1:0,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:42:
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:76:14: warning: \'Exetendcan_flag\' initialized and declared \'extern\'
+ extern uint8 Exetendcan_flag=0;
+              ^
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:77:16: warning: \'gSBC_bStandbyReqFlag\' initialized and declared \'extern\'
+ extern boolean gSBC_bStandbyReqFlag=0;
+                ^
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:78:16: warning: \'gCan_bSetTrcv_sleep_flg\' initialized and declared \'extern\'
+ extern boolean gCan_bSetTrcv_sleep_flg=0;
+                ^
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:79:16: warning: \'gSBC_bwaiTrcvSleep_flag\' initialized and declared \'extern\'
+ extern boolean gSBC_bwaiTrcvSleep_flag=0;
+                ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c: In function \'CAN_TrcvNormal_Check\':
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:54:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'static\'
+ static boolean HaCAN_PTCANBusOff_F;
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:55:16: error: storage class specified for parameter \'gCan_bSetTrcv_sleep_flg\'
+ static boolean gCan_bSetTrcv_sleep_flg;
+                ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:57:15: error: storage class specified for parameter \'SQ0_COUNTER\'
+ static uint32 SQ0_COUNTER;
+               ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:58:15: error: storage class specified for parameter \'SQ1_COUNTER\'
+ static uint32 SQ1_COUNTER;
+               ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:59:15: error: storage class specified for parameter \'SQ2_COUNTER\'
+ static uint32 SQ2_COUNTER;
+               ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:76:1: error: parameter \'KeCDDSBC_RecoverTja1145ModeCompareFail_max\' is initialized
+ uint8 KeCDDSBC_RecoverTja1145ModeCompareFail_max = 3;
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:82:1: error: parameter \'Exetendcan_flag\' is initialized
+ uint8 Exetendcan_flag=0;
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:83:1: error: parameter \'gSBC_bStandbyReqFlag\' is initialized
+ boolean gSBC_bStandbyReqFlag=0;
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:84:1: error: parameter \'gCan_bSetTrcv_sleep_flg\' is initialized
+ boolean gCan_bSetTrcv_sleep_flg=0;
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:84:9: error: redefinition of parameter \'gCan_bSetTrcv_sleep_flg\'
+ boolean gCan_bSetTrcv_sleep_flg=0;
+         ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:55:16: note: previous definition of \'gCan_bSetTrcv_sleep_flg\' was here
+ static boolean gCan_bSetTrcv_sleep_flg;
+                ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:85:1: error: parameter \'gSBC_bwaiTrcvSleep_flag\' is initialized
+ boolean gSBC_bwaiTrcvSleep_flag=0;
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:112:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:136:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:151:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:165:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:198:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ { 
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:239:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:269:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:298:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:345:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:387:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:421:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:458:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:471:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:493:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {  
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:523:2: warning: "/*" within comment [-Wcomment]
+  /*********************************************************************************************************************/
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:525:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:543:1: error: expected \'=\', \',\', \';\', \'asm\' or \'__attribute__\' before \'{\' token
+ {  
+ ^
+In file included from output\\inc/BSW_Trcv1145.h:1:0,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:42:
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:87:13: error: old-style parameter declarations in prototyped function definition
+ extern void CAN_TrcvNormal_Check(void)
+             ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:550:1: error: expected \'{\' at end of input
+ }
+ ^
+'
+===================
+None
+===================
+scons: *** [output\objs\Bootloader\sleepm\BSW_Trcv1145.o] Error 1
+b''
+b''
+b''
+b''
+b''
+b''
+b''
+scons: building terminated because of errors.

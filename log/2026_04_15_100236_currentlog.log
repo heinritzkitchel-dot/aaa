@@ -1,0 +1,210 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Bootloader\bootm\src\FBL_BootM.c
+Compiling Bsw\source\CanSM\src\CanSM_CheckTransceiverWakeFlagIndication.c
+Compiling Bsw\source\CanSM\src\CanSM_ClearTrcvWufFlagIndication.c
+Compiling Bsw\source\CanSM\src\CanSM_ConfirmPnAvailability.c
+Compiling Bsw\source\CanSM\src\CanSM_ControllerBusoff.c
+Compiling Bsw\source\CanSM\src\CanSM_ControllerModeIndication.c
+Compiling Bsw\source\CanSM\src\CanSM_GetCurrentComMode.c
+Compiling Bsw\source\CanSM\src\CanSM_GetVersionInfo.c
+b"Bootloader\\bootm\\src\\FBL_BootM.c: In function 'Fbl_BootM_IsAppValid':
+Bootloader\\bootm\\src\\FBL_BootM.c:291:67: warning: passing argument 2 of 'Fbl_SecM_SWDL_ReadSwIntegrityStatus' from incompatible pointer type
+         (void) Fbl_SecM_SWDL_ReadSwIntegrityStatus(Get_ActiveBank,&SwIntegrityStatus);
+                                                                   ^
+In file included from output\\inc/SAIC_SecM_SWDL.h:1:0,
+                 from output\\inc/..\\..\\Ecu\\DataM_MetadataInfos\\DataM_MetaDataInfos.h:27,
+                 from output\\inc/DataM_MetaDataInfos.h:1,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM_FlashArea.h:30,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM_Config.h:27,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM_ImageUpdatePriv.h:27,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM.h:27,
+                 from output\\inc/ImageM.h:1,
+                 from Bootloader\\bootm\\src\\FBL_BootM.c:28:
+output\\inc/..\\..\\Ecu\\SecM\\inc\\SAIC_SecM_SWDL.h:208:23: note: expected 'enum eSwIntegrityStatusTypes *' but argument is of type 'enum eSwValidFlagStatusTypes *'
+ extern Std_ReturnType Fbl_SecM_SWDL_ReadSwIntegrityStatus(tSwapBankTypes bank,eSwIntegrityStatusTypes *Status);
+                       ^
+Bootloader\\bootm\\src\\FBL_BootM.c: In function 'Fbl_BootM_CheckForApplication':
+Bootloader\\bootm\\src\\FBL_BootM.c:361:17: warning: implicit declaration of function 'Can_17_McmCan_DeInit' [-Wimplicit-function-declaration]
+                 Can_17_McmCan_DeInit();
+                 ^
+Bootloader\\bootm\\src\\FBL_BootM.c:361:17: warning: nested extern declaration of 'Can_17_McmCan_DeInit' [-Wnested-externs]
+"
+Compiling Bsw\source\CanSM\src\CanSM_Init.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_InternalStateTransition.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_Main.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_NetworkModes.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_RequestComMode.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_SetBaudrate.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_SetEcuPassive.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_StartWakeupSource.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_StopWakeupSource.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_TransceiverModeIndication.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_TxTimeoutException.c
+b''
+b''
+b''
+b''
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_BootLoader.c
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_ConfirmRespPend.c
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_GetKwpTimingValues.c
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_PrepareKwpTimingValues.c
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_RestartP3Timer.c
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_RestoreSecaTimer.c
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_SetKwpDefaultTimingValues.c
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_SetKwpTimingValues.c
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_SetP3MaxMonitoring.c
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_WarmStart.c
+b''
+b''
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreLib\DcmCore_DslDsd_InternalApi.c
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreLib\DcmCore_DslDsd_SignalLib.c
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreMain\DcmCore_Main.c
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreMain\DcmCore_Main_Init.c
+b''
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspObd\DcmDspObd_Mode37A.c
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspObd\DcmDspObd_Mode4.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspObd\DcmDspObd_Mode9.c
+b''
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Cdi.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Cdtcs.c
+b''
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc.c
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_GetFreezeFrameDataByRecord.c
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_RepDTCFaultDetectionCounter.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_RepFailedDTC.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_RepNumDTCByStatusMask.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_ReportDTCBySevMaskRec.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_ReportDTCSnapshotRecId.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_ReportExtendedDataRecordByDTC.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_ReportSnapshotRecordByDTC.c
+b''
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_RepSeverityOfDTC.c
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_RepSuppDTC.c
+b''
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Tp.c
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_TransferData.c
+b''
+Compiling Bsw\source\Dcm\src\Dsd\Dcm_Dsd_Lib.c
+b''
+Compiling Bsw\source\Dcm\src\Dsd\Dcm_Dsd_Rdpi.c
+b''
+Compiling Bsw\source\Dcm\src\Dsd\Dcm_Dsd_Roe.c
+b''
+Compiling Bsw\source\Dcm\src\Dsd\Dcm_Dsd_StateMachine.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_CancelTransmit.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_ComMInteraction.c
+b''
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_CopyRxData.c
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_CopyTxData.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_OBDStateMachine.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_PagedBuffer.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_Protocol.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_RxIndication.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_Security.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_Session.c
+b''
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_StartOfReception.c
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_StateMachine.c
+b''
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_TxResponse.c
+b''
+b''
+b''
+b"Bsw\\source\\Dcm\\src\\Dsl\\Dcm_Dsl_Session.c: In function 'Dcm_Prv_SetNonDefaultSesCtrlType':
+Bsw\\source\\Dcm\\src\\Dsl\\Dcm_Dsl_Session.c:91:12: warning: variable 'sessionMask_u32' set but not used [-Wunused-but-set-variable]
+     uint32 sessionMask_u32 = 0u;
+            ^
+"
+b''
+b''
+b''
+Compiling Bsw\source\CanSM\CanSM_PBcfg.c
+Compiling Bsw\source\ComM\ComM_Cfg.c
+Compiling Bsw\source\ComM\ComM_Main.c
+Compiling Bsw\source\ComM\ComM_PBcfg.c
+Compiling Bsw\source\Dcm\Dcm_Lcfg_DslDsd.c
+Compiling Bsw\source\Dcm\Dcm_Lcfg_DspUds.c
+Compiling Bsw\source\Fee\Fee_Cfg.c
+Compiling Bsw\source\NvM\NvM_Cfg.c
+b'In file included from output\\inc/ComM_Priv.h:1:0,
+                 from Bsw\\source\\ComM\\ComM_Cfg.c:27:
+output\\inc/..\\..\\Infra\\stubs\\include\\ComM_Priv.h:19:17: fatal error: Bfx.h: No such file or directory
+ #include "Bfx.h"
+                 ^
+compilation terminated.
+'
+===================
+None
+===================
+scons: *** [output\objs\Bsw\source\ComM_Cfg.o] Error 1
+b'In file included from output\\inc/ComM_Priv.h:1:0,
+                 from Bsw\\source\\ComM\\ComM_PBcfg.c:19:
+output\\inc/..\\..\\Infra\\stubs\\include\\ComM_Priv.h:19:17: fatal error: Bfx.h: No such file or directory
+ #include "Bfx.h"
+                 ^
+compilation terminated.
+'b'In file included from output\\inc/ComM_Priv.h:1:0,
+                 from Bsw\\source\\ComM\\ComM_Main.c:17:
+output\\inc/..\\..\\Infra\\stubs\\include\\ComM_Priv.h:19:17: fatal error: Bfx.h: No such file or directory
+ #include "Bfx.h"
+                 ^
+compilation terminated.
+'
+
+===================
+===================
+None
+None
+===================
+===================
+scons: *** [output\objs\Bsw\source\ComM_PBcfg.o] Error 1
+scons: *** [output\objs\Bsw\source\ComM_Main.o] Error 1
+b''
+b''
+b''
+b''
+b''
+scons: building terminated because of errors.

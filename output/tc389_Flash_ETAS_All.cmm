@@ -1,0 +1,168 @@
+; --------------------------------------------------------------------------------
+; @Title: Generic Flash script file for TC38x devices
+; @Description:
+;   Example script for flash declaration and programming of Infineon
+;   TriCore TC38x internal flash.
+; @Keywords: AURIX, Flash, Infineon, TriCore
+; @Author: MAX
+; @Chip: TC38*
+; @Copyright: (C) 1989-2016 Lauterbach GmbH, licensed for use with TRACE32(R) only
+; --------------------------------------------------------------------------------
+; $Rev: 4867 $
+; $Id: tc38x.cmm 4867 2017-10-20 11:09:04Z mobermaier $
+
+
+; Script arguments:
+;
+;   DO tc38x [PREPAREONLY] [CPU=<cpu>]
+;
+;     PREPAREONLY only declares flash but does not execute flash programming
+;
+;     CPU=<cpu> selects CPU derivative <cpu>
+;
+;     DUALPORT default value is 0 (disabled). If DualPort mode is enabled
+;             flash algorithm stays running until flash programming is
+;             finished. Data is tranferred via dual port memory access.
+;
+; Example:
+;
+;   DO ~~/demo/tricore/flash/tc38x CPU=TC387H PREPAREONLY
+;
+; Supported devices: All TC38xH and TC38xHE devices, e.g. TC387H.
+;
+; Flash:
+;   3 MByte on-chip program flash 0    at 0x80000000--0x802FFFFF (cached)
+;                                      or 0xA0000000--0xA02FFFFF (non cached)
+;   3 MByte on-chip program flash 1    at 0x80300000--0x805FFFFF (cached)
+;                                      or 0xA0300000--0xA05FFFFF (non cached)
+;   3 MByte on-chip program flash 2    at 0x80600000--0x808FFFFF (cached)
+;                                      or 0xA0600000--0xA08FFFFF (non cached)
+;   1 MByte on-chip program flash 3    at 0x80900000--0x809FFFFF (cached)
+;                                      or 0xA0900000--0xA09FFFFF (non cached)
+;
+;   512 KByte on-chip data flash 0 EEPROM sectors  at 0xAF000000--0xAF07FFFF
+;    24 KByte on-chip data flash 0 UCB sectors     at 0xAF400000--0xAF405FFF
+;    64 KByte on-chip data flash 0 CFS sectors     at 0xAF800000--0xAF80FFFF
+;   128 KByte on-chip data flash 1 HSM sectors     at 0xAFC00000--0xAFC1FFFF
+;
+; RAM:
+;    96 kByte Data Scratch-Pad RAM (DSPR) at        0xD0000000--0xD0017FFF
+;    64 kByte Instruction Scratch-Pad RAM (PSPR) at 0xC0000000--0xC000FFFF
+;
+
+LOCAL &parameters &param_prepareonly &param_cpu &param_dualport
+ENTRY %LINE &parameters
+SYStem.Option DUALPORT OFF
+
+&param_prepareonly=(STRing.SCAN(STRing.UPpeR("&parameters"),"PREPAREONLY",0)!=-1)
+&param_cpu=STRing.SCANAndExtract(STRing.UPpeR("&parameters"),"CPU=","")
+&param_dualport=0
+IF VERSION.BUILD.BASE()>=48610.
+  &param_dualport=STRing.SCANAndExtract(STRing.UPpeR("&parameters"),"DUALPORT=","0")
+  
+; ------------------------------------------------------------------------------
+; Initialize
+
+RESet
+
+IF SYStem.MODE()<5.
+(
+  SYStem.RESet
+  SYStem.CPU TC389QP
+
+  CORE.select 0.        ; CPU0 is selected for flash programming.
+  system.Option.KEYCODE 0x49 0xEB 0x46 0xA1 0xEA 0x79 0x7E 0xF3
+  SYStem.Up
+)
+SYStem.Option DUALPORT ON
+
+; Disable Watchdog Timers on TC38x
+
+; Disable the Safety Watchdog Timer (overall system level watchdog):
+PER.Set.simple D:0xF00362AC %Long 0x00000008 // SCU_WDTSCON1, Request to disable the WDT
+; Disable the CPU Watchdog Timers:
+PER.Set.simple D:0xF0036250 %Long 0x00000008 // SCU_WDTCPU0CON1, Request to disable the WDT
+PER.Set.simple D:0xF003625C %Long 0x00000008 // SCU_WDTCPU1CON1, Request to disable the WDT
+PER.Set.simple D:0xF0036268 %Long 0x00000008 // SCU_WDTCPU2CON1, Request to disable the WDT
+PER.Set.simple D:0xF0036274 %Long 0x00000008 // SCU_WDTCPU3CON1, Request to disable the WDT
+
+;Masks ECC Error
+PER.Set D:0xF8801104 %Long 0x02010000 // CPU0_FLASHCON1, MASKUECC = 01
+PER.Set D:0xF8821104 %Long 0x02010000 // CPU1_FLASHCON1, MASKUECC = 01
+PER.Set D:0xF8841104 %Long 0x02010000 // CPU2_FLASHCON1, MASKUECC = 01
+PER.Set D:0xF8861104 %Long 0x02010000 // CPU3_FLASHCON1, MASKUECC = 01
+; ------------------------------------------------------------------------------
+; Flash Declaration
+
+FLASH.RESet
+
+; Program flash PF0
+FLASH.Create  1. 0xA0000000--0xA00FFFFF 0x4000 TARGET Long 0.  ; PS0, S0..S63
+FLASH.Create  2. 0xA0100000--0xA01FFFFF 0x4000 TARGET Long 0.  ; PS1, S64..S127
+FLASH.Create  3. 0xA0200000--0xA02FFFFF 0x4000 TARGET Long 0.  ; PS2, S128..S191
+; Program flash PF1
+FLASH.Create  4. 0xA0300000--0xA03FFFFF 0x4000 TARGET Long 1.  ; PS0, S0..S63
+FLASH.Create  5. 0xA0400000--0xA04FFFFF 0x4000 TARGET Long 1.  ; PS1, S64..S127
+FLASH.Create  6. 0xA0500000--0xA05FFFFF 0x4000 TARGET Long 1.  ; PS2, S128..S191
+; Program flash PF2
+FLASH.Create  7. 0xA0600000--0xA06FFFFF 0x4000 TARGET Long 2.  ; PS0, S0..S63
+FLASH.Create  8. 0xA0700000--0xA07FFFFF 0x4000 TARGET Long 2.  ; PS1, S64..S127
+FLASH.Create  9. 0xA0800000--0xA08FFFFF 0x4000 TARGET Long 2.  ; PS2, S128..S191
+; Program flash PF3
+FLASH.Create 10. 0xA0900000--0xA09FFFFF 0x4000 TARGET Long 3.  ; PS0, S0..S63
+
+; Data flash DF0
+FLASH.Create 17. 0xAF000000--0xAF07FFFF 0x1000 TARGET Long   ; DF0, DF0_EEPROM0..DF0_EEPROM127
+FLASH.Create 18. 0xAF400000--0xAF4007FF 0x0200 TARGET Long   ; DF0, DF0_UCB0..DF0_UCB3
+FLASH.Create 18. 0xAF400800--0xAF400DFF 0x0200 NOP    Long   ; DF0, DF0_UCB4..DF0_UCB6
+FLASH.Create 18. 0xAF400E00--0xAF4017FF 0x0200 TARGET Long   ; DF0, DF0_UCB7..DF0_UCB11
+FLASH.Create 18. 0xAF401800--0xAF4021FF 0x0200 NOP    Long   ; DF0, DF0_UCB12..DF0_UCB16
+FLASH.Create 18. 0xAF402200--0xAF4029FF 0x0200 TARGET Long   ; DF0, DF0_UCB17..DF0_UCB20
+FLASH.Create 18. 0xAF402A00--0xAF4031FF 0x0200 NOP    Long   ; DF0, DF0_UCB21..DF0_UCB24
+FLASH.Create 18. 0xAF403200--0xAF4039FF 0x0200 TARGET Long   ; DF0, DF0_UCB25..DF0_UCB28
+FLASH.Create 18. 0xAF403A00--0xAF405FFF 0x0200 NOP    Long   ; DF0, DF0_UCB29..DF0_UCB47
+FLASH.Create 19. 0xAF800000--0xAF80FFFF 0x0200 NOP    Long   ; DF0, DF0_CFS0..DF0_CFS127
+; Data flash DF1
+FLASH.Create 20. 0xAFC00000--0xAFC1FFFF 0x1000 NOP    Long   ; DF1, DF1_EEPROM (HSM)
+
+; All FLASH write cycles to <address_range> are performed to the address range starting with <alias_address>
+;                 <address_range>       <alias_address>
+
+IF &param_dualport==0
+ FLASH.TARGET 0xC0000000 0xD0000000 0x4000 ~~/demo/tricore/flash/long/tc3.bin
+ELSE
+ FLASH.TARGET 0xC0000000 0xD0000000 0x4000 ~~/demo/tricore/flash/long/tc3.bin /DualPort
+
+; Flash script ends here if called with parameter PREPAREONLY
+IF &param_prepareonly
+  ENDDO PREPAREDONE
+
+; ------------------------------------------------------------------------------
+; Example for download
+
+DIALOG.YESNO "Program internal flash memory?"
+LOCAL &progflash
+ENTRY &progflash
+IF &progflash
+(
+  
+  ; Flash programming area A 
+  FLASH.CreateALIAS 0x80000000--0x803FFFFF 0xA0000000
+  FLASH.CreateALIAS 0x80600000--0x809FFFFF 0xA0600000
+  FLASH.reProgram 0x80000000--0x809FFFFF 
+  
+  ;Flash UCB  
+  FLASH.reProgram 0xAF000000--0xAF07FFFF
+  FLASH.reProgram 0xAF400000--0xAF4007FF
+  FLASH.reProgram 0xAF400E00--0xAF4017FF
+  FLASH.reProgram 0xAF402200--0xAF4029FF
+  FLASH.reProgram 0xAF403200--0xAF4039FF
+  
+  Data.LOAD.auto *	
+  
+  ; Finally program flash memory
+  FLASH.reProgram.off
+)
+
+SYStem.Option DUALPORT ON
+ENDDO

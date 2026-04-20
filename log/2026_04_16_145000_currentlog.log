@@ -1,0 +1,79 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Bootloader\bootm\src\FBL_BootM.c
+Compiling Bootloader\progm\src\FBL_ProgM.c
+Compiling Bootloader\sbcm\src\BSW_PwrMng.c
+Compiling Bootloader\sbcm\src\BSW_SBC_Fbl_Init.c
+Compiling Bootloader\sbcm\src\BSW_SBC_Lib.c
+Compiling Bootloader\sleepm\src\Sleep_Main.c
+Compiling Bsw\source\CanIf\src\CanIf_Baudrate.c
+Compiling Bsw\source\CanIf\src\CanIf_Controller.c
+b"Bootloader\\sbcm\\src\\BSW_PwrMng.c:123:13: warning: 'PwrMng_EnableDFW_ISC' defined but not used [-Wunused-function]
+ static void PwrMng_EnableDFW_ISC(void)
+             ^
+Bootloader\\sbcm\\src\\BSW_PwrMng.c:134:13: warning: 'PwrMng_EnableDFW' defined but not used [-Wunused-function]
+ static void PwrMng_EnableDFW(void)
+             ^
+"
+b''
+Compiling Bsw\source\CanIf\src\CanIf_GetTxConfirmationState.c
+Compiling Bsw\source\CanIf\src\CanIf_GetVersionInfo.c
+b''
+b''
+Compiling Bsw\source\CanIf\src\CanIf_Init.c
+Compiling Bsw\source\CanIf\src\CanIf_PduMode.c
+b"In file included from output\\inc/Sleep.h:1:0,
+                 from Bootloader\\sleepm\\src\\Sleep_Main.c:24:
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\Sleep.h:46:8: error: unknown type name 'uint32'
+ extern uint32 Sleep_Timer_DefaultSession;
+        ^
+Bootloader\\sleepm\\src\\Sleep_Main.c:57:8: error: conflicting types for 'Sleep_Timer_DefaultSession'
+ uint32 Sleep_Timer_DefaultSession = 0U;
+        ^
+In file included from output\\inc/Sleep.h:1:0,
+                 from Bootloader\\sleepm\\src\\Sleep_Main.c:24:
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\Sleep.h:46:15: note: previous declaration of 'Sleep_Timer_DefaultSession' was here
+ extern uint32 Sleep_Timer_DefaultSession;
+               ^
+Bootloader\\sleepm\\src\\Sleep_Main.c: In function 'Sleep_defaultsession_MonitorMainFunction':
+Bootloader\\sleepm\\src\\Sleep_Main.c:207:17: warning: implicit declaration of function 'CAN_TrcvSleepReq' [-Wimplicit-function-declaration]
+                 CAN_TrcvSleepReq();
+                 ^
+Bootloader\\sleepm\\src\\Sleep_Main.c:207:17: warning: nested extern declaration of 'CAN_TrcvSleepReq' [-Wnested-externs]
+"
+===================
+None
+===================
+scons: *** [output\objs\Bootloader\sleepm\Sleep_Main.o] Error 1
+b'Bootloader\\sbcm\\src\\BSW_SBC_Fbl_Init.c:55:1: warning: "/*" within comment [-Wcomment]
+ /**    avoid bist failure due to previous flag ;Clear the relevant registers before  bist    **/                   
+ ^
+'b''
+
+b"Bootloader\\bootm\\src\\FBL_BootM.c: In function 'Fbl_BootM_IsAppValid':
+Bootloader\\bootm\\src\\FBL_BootM.c:291:67: warning: passing argument 2 of 'Fbl_SecM_SWDL_ReadSwIntegrityStatus' from incompatible pointer type
+         (void) Fbl_SecM_SWDL_ReadSwIntegrityStatus(Get_ActiveBank,&SwIntegrityStatus);
+                                                                   ^
+In file included from output\\inc/SAIC_SecM_SWDL.h:1:0,
+                 from output\\inc/..\\..\\Ecu\\DataM_MetadataInfos\\DataM_MetaDataInfos.h:27,
+                 from output\\inc/DataM_MetaDataInfos.h:1,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM_FlashArea.h:30,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM_Config.h:27,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM_ImageUpdatePriv.h:27,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM.h:27,
+                 from output\\inc/ImageM.h:1,
+                 from Bootloader\\bootm\\src\\FBL_BootM.c:28:
+output\\inc/..\\..\\Ecu\\SecM\\inc\\SAIC_SecM_SWDL.h:208:23: note: expected 'enum eSwIntegrityStatusTypes *' but argument is of type 'enum eSwValidFlagStatusTypes *'
+ extern Std_ReturnType Fbl_SecM_SWDL_ReadSwIntegrityStatus(tSwapBankTypes bank,eSwIntegrityStatusTypes *Status);
+                       ^
+Bootloader\\bootm\\src\\FBL_BootM.c: In function 'Fbl_BootM_CheckForApplication':
+Bootloader\\bootm\\src\\FBL_BootM.c:361:17: warning: implicit declaration of function 'Can_17_McmCan_DeInit' [-Wimplicit-function-declaration]
+                 Can_17_McmCan_DeInit();
+                 ^
+Bootloader\\bootm\\src\\FBL_BootM.c:361:17: warning: nested extern declaration of 'Can_17_McmCan_DeInit' [-Wnested-externs]
+"
+b''
+b''
+b''
+b''
+scons: building terminated because of errors.

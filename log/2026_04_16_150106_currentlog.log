@@ -1,0 +1,280 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Bootloader\sleepm\src\BSW_Trcv1145.c
+Compiling Bsw\source\CanIf\src\CanIf_RxIndication.c
+Compiling Bsw\source\CanIf\src\CanIf_SetDynamicTxId.c
+Compiling Bsw\source\CanIf\src\CanIf_Shared.c
+Compiling Bsw\source\CanIf\src\CanIf_Transceiver.c
+Compiling Bsw\source\CanIf\src\CanIf_Transmit.c
+Compiling Bsw\source\CanIf\src\CanIf_TriggerTransmit.c
+Compiling Bsw\source\CanIf\src\CanIf_TxConfirmation.c
+b'Bootloader\\sleepm\\src\\BSW_Trcv1145.c:72:1: error: unknown type name \'CanTrcv_TrcvIDType\'
+ CanTrcv_TrcvIDType ComC_Tja1145PNFromSpi;
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:83:9: error: non-static declaration of \'gCan_bSetTrcv_sleep_flg\' follows static declaration
+ boolean gCan_bSetTrcv_sleep_flg=0;
+         ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:54:16: note: previous declaration of \'gCan_bSetTrcv_sleep_flg\' was here
+ static boolean gCan_bSetTrcv_sleep_flg;
+                ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c: In function \'ComC_Tja1145_SpiSyncTransmit\':
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:121:55: warning: passing argument 2 of \'Spi_SetupEB\' from incompatible pointer type
+  Spi_SetupEB(SpiConf_SpiChannel_SpiCh_Trcv1145_H2CAN, (const uint16* const)&(ComC_Tja1145_SpiCmdBuf), (const uint16* const)&(ComC_Tja1145_SpiReadBuf), 1U);
+                                                       ^
+In file included from output\\inc/Spi.h:1:0,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:29,
+                 from output\\inc/CanTrcv_Cfg.h:1,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\api\\CanTrcv.h:14,
+                 from output\\inc/CanTrcv.h:1,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:41:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\inc\\Spi.h:813:23: note: expected \'const Spi_DataBufferType * const\' but argument is of type \'const short unsigned int *\'
+ extern Std_ReturnType Spi_SetupEB
+                       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:121:103: warning: passing argument 3 of \'Spi_SetupEB\' from incompatible pointer type
+  Spi_SetupEB(SpiConf_SpiChannel_SpiCh_Trcv1145_H2CAN, (const uint16* const)&(ComC_Tja1145_SpiCmdBuf), (const uint16* const)&(ComC_Tja1145_SpiReadBuf), 1U);
+                                                                                                       ^
+In file included from output\\inc/Spi.h:1:0,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:29,
+                 from output\\inc/CanTrcv_Cfg.h:1,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\api\\CanTrcv.h:14,
+                 from output\\inc/CanTrcv.h:1,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:41:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\inc\\Spi.h:813:23: note: expected \'const Spi_DataBufferType * const\' but argument is of type \'const short unsigned int *\'
+ extern Std_ReturnType Spi_SetupEB
+                       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c: In function \'ComC_Tja1145_SpiSyncRead_PN\':
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:215:232: error: \'CanTrcv_30_Tja1145_Prob\' undeclared (first use in this function)
+  if(((u8ReadValue_2A != 0x18u)||(u8ReadValue_26 != 0x05u)||(u8ReadValue_29 != 0x00u)||(u8ReadValue_2D != 0xfcu)||(u8ReadValue_2E != 0x01u)||(u8ReadValue_2F != 0x00u)||((u8ReadValue_20&0x70u) != 0x70u)||(u8ReadValue_23 != 0x01u))&&(CanTrcv_30_Tja1145_Prob->isInit==1U))
+                                                                                                                                                                                                                                        ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:215:232: note: each undeclared identifier is reported only once for each function it appears in
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:217:27: error: \'CANTRCV_TRCVPN_MISS\' undeclared (first use in this function)
+   ComC_Tja1145PNFromSpi = CANTRCV_TRCVPN_MISS;
+                           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:221:27: error: \'CANTRCV_TRCVPN_Unconfig\' undeclared (first use in this function)
+   ComC_Tja1145PNFromSpi = CANTRCV_TRCVPN_Unconfig; 
+                           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:225:27: error: \'CANTRCV_TRCVPN_OK\' undeclared (first use in this function)
+   ComC_Tja1145PNFromSpi = CANTRCV_TRCVPN_OK;  
+                           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c: In function \'ComC_Tja1145_CompareTrcvPN\':
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:300:31: error: \'CANTRCV_TRCVPN_MISS\' undeclared (first use in this function)
+   if(ComC_Tja1145PNFromSpi == CANTRCV_TRCVPN_MISS)
+                               ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c: In function \'TJA1145_GotoSleep\':
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:389:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X60, 0xff);   
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:390:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X61, 0xff);
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:391:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X63, 0xff);  
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:392:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X64, 0xff); 
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:394:8: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+  (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X0A, 0x00);
+        ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:396:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X29, 0x00);
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:397:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X2A, 0x18);
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:399:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X2D, 0xfc);
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:400:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X2E, 0x01);
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:402:8: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+  (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X26, 0x05);  
+        ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:403:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X2F, 0x00);
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:405:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X20, 0x71);
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:407:8: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+  (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X23, 0x01);   /* enable wakeup function\xef\xbc\x9aset CWE=1 */
+        ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:409:8: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+  (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X01, 0x01);
+        ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:410:8: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+  (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X0A, 0xff); 
+        ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c: In function \'TJA1145_GotoNormal\':
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:423:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X60, 0xff);   
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:424:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X61, 0xff);
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:425:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X63, 0xff);  
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:426:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X64, 0xff); 
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:428:8: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+  (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X0A, 0x00);
+        ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:430:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X29, 0x00);
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:431:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X2A, 0x18);
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:433:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X2D, 0xfc);
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:434:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X2E, 0x01);
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:436:8: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+  (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X26, 0x05);  
+        ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:437:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X2F, 0x00);
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:439:11: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+     (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X20, 0x71);
+           ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:441:8: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+  (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X23, 0x01);   /* enable wakeup function\xef\xbc\x9aset CWE=1 */
+        ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:443:8: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+  (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X01, 0x07);
+        ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:444:8: error: too many arguments to function \'ComC_Tja1145_SpiSyncWrite\'
+  (void)ComC_Tja1145_SpiSyncWrite(Channel,Sequence,0X0A, 0xff); 
+        ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:149:7: note: declared here
+ uint8 ComC_Tja1145_SpiSyncWrite(uint8 u8Address, uint8 u8SpiData)
+       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c: In function \'CAN_TrcvSleepReq\':
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:495:26: error: expected statement before \')\' token
+  if(gBsw_bKL15_flag == 0))
+                          ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:499:4: warning: implicit declaration of function \'SBC_GoTONormal\' [-Wimplicit-function-declaration]
+    SBC_GoTONormal();
+    ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:499:4: warning: nested extern declaration of \'SBC_GoTONormal\' [-Wnested-externs]
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:502:4: warning: implicit declaration of function \'SBC_DisableWD\' [-Wimplicit-function-declaration]
+    SBC_DisableWD();
+    ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:502:4: warning: nested extern declaration of \'SBC_DisableWD\' [-Wnested-externs]
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:508:2: error: \'else\' without a previous \'if\'
+  else 
+  ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c: At top level:
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:522:2: warning: "/*" within comment [-Wcomment]
+  /*********************************************************************************************************************/
+ ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c: In function \'CAN_ComC\':
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:526:30: error: \'CANTRCV_TRCVPN_MISS\' undeclared (first use in this function)
+  if(ComC_Tja1145PNFromSpi == CANTRCV_TRCVPN_MISS)
+                              ^
+'
+===================
+None
+===================
+scons: *** [output\objs\Bootloader\sleepm\BSW_Trcv1145.o] Error 1
+b''
+b''
+b''
+b''
+b''
+b''
+b''
+scons: building terminated because of errors.

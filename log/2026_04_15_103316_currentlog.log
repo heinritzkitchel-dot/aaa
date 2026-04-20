@@ -1,0 +1,215 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Bootloader\sbcm\src\BSW_SBC_Fbl_Init.c
+Compiling Bootloader\sbcm\src\BSW_SBC_Lib.c
+Compiling Bsw\source\CanIf\src\CanIf_Baudrate.c
+Compiling Bsw\source\CanIf\src\CanIf_Controller.c
+Compiling Bsw\source\CanIf\src\CanIf_GetTxConfirmationState.c
+Compiling Bsw\source\CanIf\src\CanIf_GetVersionInfo.c
+Compiling Bsw\source\CanIf\src\CanIf_Init.c
+Compiling Bsw\source\CanIf\src\CanIf_PduMode.c
+b'Bootloader\\sbcm\\src\\BSW_SBC_Fbl_Init.c:55:1: warning: "/*" within comment [-Wcomment]
+ /**    avoid bist failure due to previous flag ;Clear the relevant registers before  bist    **/                   
+ ^
+'
+Compiling Bsw\source\CanIf\src\CanIf_Prv.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_Prv_Buffer.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_Rb_Apis.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_ReadNotifStatus.c
+b''
+b''
+Compiling Bsw\source\CanIf\src\CanIf_ReadRxPduData.c
+Compiling Bsw\source\CanIf\src\CanIf_RxIndication.c
+b''
+b''
+Compiling Bsw\source\CanIf\src\CanIf_SetDynamicTxId.c
+Compiling Bsw\source\CanIf\src\CanIf_Shared.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_Transceiver.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_Transmit.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_TriggerTransmit.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_TxConfirmation.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_Wakeup.c
+b''
+b''
+Compiling Bsw\source\CanIf\src\CanIf_XCore.c
+b''
+Compiling Bsw\source\CanTrcv\src\CanTrcv.c
+b''
+b''
+b''
+b''
+b''
+b''
+b"Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_SetOpMode_TJA1145':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:997:13: warning: implicit declaration of function 'CanIf_ConfirmPnAvailability' [-Wimplicit-function-declaration]
+             CanIf_ConfirmPnAvailability(Transceiver);
+             ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:997:13: warning: nested extern declaration of 'CanIf_ConfirmPnAvailability' [-Wnested-externs]
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_CheckWakeFlag':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:2782:13: warning: implicit declaration of function 'CanIf_CheckTrcvWakeFlagIndication' [-Wimplicit-function-declaration]
+             CanIf_CheckTrcvWakeFlagIndication(Transceiver);
+             ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:2782:13: warning: nested extern declaration of 'CanIf_CheckTrcvWakeFlagIndication' [-Wnested-externs]
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_ClearTrcvWufFlag':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:3301:17: warning: implicit declaration of function 'CanIf_ClearTrcvWufFlagIndication' [-Wimplicit-function-declaration]
+                 CanIf_ClearTrcvWufFlagIndication(Transceiver);
+                 ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:3301:17: warning: nested extern declaration of 'CanIf_ClearTrcvWufFlagIndication' [-Wnested-externs]
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_WaitUs':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:3392:11: warning: 'CurrentTimerValue_o' is used uninitialized in this function [-Wuninitialized]
+         if(CurrentTimerValue_o == OldTimerValue)
+           ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_SetTransceiverMode_Dio':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:3442:16: warning: 'CanTrcv_StateChangeTime_o' may be used uninitialized in this function [-Wmaybe-uninitialized]
+     DiffTime_o = (CurrentTime_o - StartTime_o) ;
+                ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:789:25: note: 'CanTrcv_StateChangeTime_o' was declared here
+     CanTrcv_Cfg_Tick_to CanTrcv_StateChangeTime_o;
+                         ^
+"
+Compiling Bsw\source\CanIf\CanIf_cfg.c
+Compiling Bsw\source\CanIf\CanIf_PBcfg.c
+Compiling Bsw\source\CanTrcv\CanTrcv_Cfg.c
+Compiling Infra\blsm\src\BLSM_CallOuts.c
+Compiling Infra\integration\bsw\src\CanIf_Write_Integration.c
+Compiling Ecu\EcuM\src\EcuMgt.c
+b''
+b''
+b''
+b"Infra\\blsm\\src\\BLSM_CallOuts.c: In function 'Fbl_BLSM_InitOne':
+Infra\\blsm\\src\\BLSM_CallOuts.c:90:2: warning: implicit declaration of function 'SBC_Fbl_Init' [-Wimplicit-function-declaration]
+  SBC_Fbl_Init();
+  ^
+Infra\\blsm\\src\\BLSM_CallOuts.c:90:2: warning: nested extern declaration of 'SBC_Fbl_Init' [-Wnested-externs]
+"
+b''
+Compiling Ecu\Os\src\Os_Tasks.c
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Dma_PBcfg.c
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Spi_PBcfg.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Dma\src\Dma.c
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Spi\src\Spi.c
+Compiling Ecu\Routines\src\SAIC_Special_Boot_Routines.c
+Compiling Ecu\SecM\src\SAIC_SecM_Common.c
+Compiling Ecu\SecM\src\SAIC_SecM_HsmApis.c
+b''
+Compiling Ecu\SecM\src\SAIC_SecM_SeedKey.c
+b''
+Compiling Ecu\SecM\src\SAIC_SecM_SWDL.c
+b"Ecu\\Os\\src\\Os_Tasks.c: In function 'OsTask_1ms':
+Ecu\\Os\\src\\Os_Tasks.c:94:5: warning: implicit declaration of function 'Fls_17_Dmu_MainFunction' [-Wimplicit-function-declaration]
+     Fls_MainFunction(); 
+     ^
+Ecu\\Os\\src\\Os_Tasks.c:94:5: warning: nested extern declaration of 'Fls_17_Dmu_MainFunction' [-Wnested-externs]
+"
+Compiling Ecu\WdgM\src\FBL_WdgM.c
+b''
+Compiling Ecu\WdgM\src\FBL_WdgM_Port.c
+b''
+Compiling Ecu\DataM_MetadataInfos\DataM_MetaDataInfos.c
+b"Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c: In function 'HSM_SecureUpdate_SetKeySM2':
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c:385:13: warning: initialization discards 'const' qualifier from pointer target type
+             .pubKey = key,
+             ^
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c: In function 'HSM_SecureUpdate_SetKeyECC':
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c:453:13: warning: initialization discards 'const' qualifier from pointer target type
+             .pubKey = key,
+             ^
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c: At top level:
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c:69:13: warning: 'GetResource' defined but not used [-Wunused-function]
+ static void GetResource(void)
+             ^
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c:81:13: warning: 'ReleaseResource' defined but not used [-Wunused-function]
+ static void ReleaseResource(void)
+             ^
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c:93:13: warning: 'GetCounterValue' defined but not used [-Wunused-function]
+ static void GetCounterValue(uint32* pStartingValue) /* Get ms count */
+             ^
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c:108:13: warning: 'GetElapsedCounterValue' defined but not used [-Wunused-function]
+ static void GetElapsedCounterValue(uint32 value, uint32* pElapsedValue) /* Get ms different */
+             ^
+"
+Compiling Ecu\DataM_MetadataInfos\DataM_MetaDataInfos_Callback.c
+b"Ecu\\Routines\\src\\SAIC_Special_Boot_Routines.c: In function 'Routine_0x0209_UpdatePsi':
+Ecu\\Routines\\src\\SAIC_Special_Boot_Routines.c:234:9: warning: multi-line comment [-Wcomment]
+         // ( (IntegrityStatus == INTEGRITY_APP_CAL_VALID) ? ((void)Fbl_SecM_SWDL_WriteSwIntegrityStatus(Get_InactiveBank,INTEGRITY_APP_CAL_VALID)) : \\
+         ^
+Ecu\\Routines\\src\\SAIC_Special_Boot_Routines.c:244:25: warning: comparison between 'eSwIntegrityStatusTypes' and 'enum <anonymous>' [-Wenum-compare]
+     if (IntegrityStatus == VALIDFLAG_APP_CAL_VALID && (rawPsiBE == PSI_RAW_VAL_INVALID))
+                         ^
+Ecu\\Routines\\src\\SAIC_Special_Boot_Routines.c: In function 'Routine_0x0202_CheckRoutine':
+Ecu\\Routines\\src\\SAIC_Special_Boot_Routines.c:297:13: warning: implicit declaration of function 'SAIC_SecM_FlsDrvIntegrity_Verification' [-Wimplicit-function-declaration]
+             IntegrityStatus = SAIC_SecM_FlsDrvIntegrity_Verification(dataIn1);
+             ^
+Ecu\\Routines\\src\\SAIC_Special_Boot_Routines.c:297:13: warning: nested extern declaration of 'SAIC_SecM_FlsDrvIntegrity_Verification' [-Wnested-externs]
+"
+Compiling Ecu\DataM_MetadataInfos\DataM_MetaDataInfos_Read.c
+b''
+Compiling Ecu\DataM_MetadataInfos\DataM_MetaDataInfos_Write.c
+b"Ecu\\SecM\\src\\SAIC_SecM_SeedKey.c: In function 'FAW_KeyAlgorithm_Generic_Algorithm':
+Ecu\\SecM\\src\\SAIC_SecM_SeedKey.c:342:5: warning: statement with no effect [-Wunused-value]
+     for( data_cnt; data_cnt < 16; data_cnt++)
+     ^
+Ecu\\SecM\\src\\SAIC_SecM_SeedKey.c: In function 'PrvIsKeyMatched':
+Ecu\\SecM\\src\\SAIC_SecM_SeedKey.c:511:83: warning: passing argument 2 of 'FAW_KeyAlgorithm_Generic_Algorithm' discards 'const' qualifier from pointer target type
+     unsigned int generatedKey = FAW_KeyAlgorithm_Generic_Algorithm(GeneratedSeed, longKey); 
+                                                                                   ^
+Ecu\\SecM\\src\\SAIC_SecM_SeedKey.c:337:8: note: expected 'unsigned char *' but argument is of type 'const uint8 *'
+ uint32 FAW_KeyAlgorithm_Generic_Algorithm(unsigned char* seed, unsigned char*longKey)  /* PRQA S 3673, 1503 */
+        ^
+"
+Compiling Ecu\SWDL\SWDL_GetProgConditions.c
+b"In file included from output\\inc/SAIC_SecM_Startup.h:1:0,
+                 from Ecu\\SecM\\src\\SAIC_SecM_SWDL.c:28:
+Ecu\\SecM\\src\\SAIC_SecM_SWDL.c: In function 'Fbl_SecM_ValidateSignerHeader':
+output\\inc/..\\..\\Ecu\\SecM\\inc\\SAIC_SecM_Startup.h:35:104: warning: assignment makes integer from pointer without a cast
+ #define Fbl_Set_HsmRegParam(id,addr,len)    (HsmRegParaDynamic.ModuleID=id, HsmRegParaDynamic.StartAddr=addr, HsmRegParaDynamic.Length=len)
+                                                                                                        ^
+Ecu\\SecM\\src\\SAIC_SecM_SWDL.c:505:9: note: in expansion of macro 'Fbl_Set_HsmRegParam'
+         Fbl_Set_HsmRegParam(HSM_BANKA_SIGN_MODULE_ID, &signedHeaderAddr[274], 100);
+         ^
+output\\inc/..\\..\\Ecu\\SecM\\inc\\SAIC_SecM_Startup.h:35:104: warning: assignment makes integer from pointer without a cast
+ #define Fbl_Set_HsmRegParam(id,addr,len)    (HsmRegParaDynamic.ModuleID=id, HsmRegParaDynamic.StartAddr=addr, HsmRegParaDynamic.Length=len)
+                                                                                                        ^
+Ecu\\SecM\\src\\SAIC_SecM_SWDL.c:517:13: note: in expansion of macro 'Fbl_Set_HsmRegParam'
+             Fbl_Set_HsmRegParam(HSM_BANKA_SIGN_MODULE_ID, &signature_alignbuf[0], 210);
+             ^
+Ecu\\SecM\\src\\SAIC_SecM_SWDL.c: In function 'Fbl_SecM_SignHeader_Verification':
+Ecu\\SecM\\src\\SAIC_SecM_SWDL.c:583:1: warning: control reaches end of non-void function [-Wreturn-type]
+ }
+ ^
+Ecu\\SecM\\src\\SAIC_SecM_SWDL.c: In function 'Fbl_SecM_ValidateSignerHeader':
+Ecu\\SecM\\src\\SAIC_SecM_SWDL.c:510:11: warning: 'RetValue' is used uninitialized in this function [-Wuninitialized]
+         if(E_OK == RetValue)
+           ^
+"
+Compiling Ecu\SWDL\SWDL_ProcessRequestDownload.c
+b''
+Compiling Ecu\SWDL\SWDL_WriteMemory.c
+b''
+b''
+b''
+b''
+b''
+b''
+b''
+b''
+Linking output\D_HDU260_PBL.elf...
+b"d:/hightec/toolchains/tricore/v4.9.4.1/bin/../lib/gcc/tricore/4.9.4/../../../../tricore/bin/ld.exe:Ecu\\Platform\\link\\SAIC_HIGHTEC_PBL.ld:343: warning: memory region `dsram0_Noinit_Area' not declared
+output\\objs\\Bsw\\source\\Dcm\\src\\DcmDsp\\DcmDspUds_RequestTransferExit.o: In function `Dcm_Dsp_RequestTransferExit_Ini':
+E:\\01_SVNM\\02_PATAC\\01_APU\\03_WorkSpace_Boot\\01_Trunk\\02_APU_HW_B_SW_C_BOOT/Bsw\\source\\Dcm\\src\\DcmDsp\\DcmDspUds/DcmDspUds_RequestTransferExit.c:36: error: undefined reference to `DcmAppl_Dcm_ProcessRequestTransferExit'
+collect2.exe: error: ld returned 1 exit status
+"
+===================
+None
+===================
+scons: *** [output\D_HDU260_PBL.elf] Error 1
+scons: building terminated because of errors.

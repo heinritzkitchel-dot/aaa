@@ -1,0 +1,99 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Bootloader\bootm\src\FBL_BootM.c
+Compiling Bootloader\progm\src\FBL_ProgM.c
+Compiling Bootloader\sbcm\src\BSW_PwrMng.c
+Compiling Bootloader\sbcm\src\BSW_SBC_Fbl_Init.c
+Compiling Bootloader\sbcm\src\BSW_SBC_Lib.c
+Compiling Bootloader\sleepm\src\Sleep_Main.c
+Compiling Bsw\source\CanIf\src\CanIf_Baudrate.c
+Compiling Bsw\source\CanIf\src\CanIf_Controller.c
+b'All licenses in use (-22) (rlm stat (0)) (product: tricore-gcc, version: 4.9.4)
+license check: No valid license!
+Bootloader\\bootm\\src\\FBL_BootM.c:1:0: error: error in licenser
+ /*********************************************************************************************************************
+ ^
+Bootloader\\bootm\\src\\FBL_BootM.c:1:0: error: license check failed
+'
+===================
+None
+===================
+scons: *** [output\objs\Bootloader\bootm\FBL_BootM.o] Error 1
+b'All licenses in use (-22) (rlm stat (0)) (product: tricore-gcc, version: 4.9.4)
+license check: No valid license!
+Bootloader\\progm\\src\\FBL_ProgM.c:1:0: error: error in licenser
+ /*********************************************************************************************************************
+ ^
+Bootloader\\progm\\src\\FBL_ProgM.c:1:0: error: license check failed
+'
+===================
+None
+===================
+scons: *** [output\objs\Bootloader\progm\FBL_ProgM.o] Error 1
+b'All licenses in use (-22) (rlm stat (0)) (product: tricore-gcc, version: 4.9.4)
+license check: No valid license!
+Bootloader\\sbcm\\src\\BSW_PwrMng.c:1:0: error: error in licenser
+ /**********************************************************************************************************************
+ ^
+Bootloader\\sbcm\\src\\BSW_PwrMng.c:1:0: error: license check failed
+'
+===================
+None
+===================
+scons: *** [output\objs\Bootloader\sbcm\BSW_PwrMng.o] Error 1
+b'All licenses in use (-22) (rlm stat (0)) (product: tricore-gcc, version: 4.9.4)
+license check: No valid license!
+Bootloader\\sbcm\\src\\BSW_SBC_Fbl_Init.c:1:0: error: error in licenser
+ /**********************************************************************************************************************
+ ^
+Bootloader\\sbcm\\src\\BSW_SBC_Fbl_Init.c:1:0: error: license check failed
+'
+===================
+None
+===================
+scons: *** [output\objs\Bootloader\sbcm\BSW_SBC_Fbl_Init.o] Error 1
+b'All licenses in use (-22) (rlm stat (0)) (product: tricore-gcc, version: 4.9.4)
+license check: No valid license!
+Bootloader\\sbcm\\src\\BSW_SBC_Lib.c:1:0: error: error in licenser
+ /********************************************************************************************************************
+ ^
+Bootloader\\sbcm\\src\\BSW_SBC_Lib.c:1:0: error: license check failed
+'
+===================
+None
+===================
+scons: *** [output\objs\Bootloader\sbcm\BSW_SBC_Lib.o] Error 1
+b'All licenses in use (-22) (rlm stat (0)) (product: tricore-gcc, version: 4.9.4)
+license check: No valid license!
+Bootloader\\sleepm\\src\\Sleep_Main.c:1:0: error: error in licenser
+ /*********************************************************************************************************************
+ ^
+Bootloader\\sleepm\\src\\Sleep_Main.c:1:0: error: license check failed
+'
+===================
+None
+===================
+scons: *** [output\objs\Bootloader\sleepm\Sleep_Main.o] Error 1
+b'All licenses in use (-22) (rlm stat (0)) (product: tricore-gcc, version: 4.9.4)
+license check: No valid license!
+Bsw\\source\\CanIf\\src\\CanIf_Controller.c:1:0: error: error in licenser
+ 
+ ^
+Bsw\\source\\CanIf\\src\\CanIf_Controller.c:1:0: error: license check failed
+'
+===================
+None
+===================
+scons: *** [output\objs\Bsw\source\CanIf\CanIf_Controller.o] Error 1
+b'All licenses in use (-22) (rlm stat (0)) (product: tricore-gcc, version: 4.9.4)
+license check: No valid license!
+Bsw\\source\\CanIf\\src\\CanIf_Baudrate.c:1:0: error: error in licenser
+ 
+ ^
+Bsw\\source\\CanIf\\src\\CanIf_Baudrate.c:1:0: error: license check failed
+'
+===================
+None
+===================
+scons: *** [output\objs\Bsw\source\CanIf\CanIf_Baudrate.o] Error 1
+scons: building terminated because of errors.

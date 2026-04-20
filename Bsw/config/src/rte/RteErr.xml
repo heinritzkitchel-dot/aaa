@@ -1,0 +1,19 @@
+<RTEGEN>
+  <VERSION-INFO>
+    <RTEGen>RTA-RTE V7.4.1 </RTEGen>
+  </VERSION-INFO>
+  <MESSAGES>
+    <MESSAGE SEVERITY="ERROR">
+      <CODE>E001224</CODE>
+      <FILE>D:/ETAS_FBL_WR_SOTA/PrimaryBootLoader/Bsw/config/ecu_config/bsw/gen/ComStack_Types.arxml</FILE>
+      <LINE>31</LINE>
+      <LOCATION>/AUTOSAR_Comtype/ImplementationDataTypes/PduIdType</LOCATION>
+      <TEXT>Element &apos;PduIdType&apos; has a duplicate name within context &apos;/AUTOSAR_Comtype/ImplementationDataTypes&apos; but is not defined by AUTOSAR as splittable. Splittable elements and packages with the same name are merged but all sub-elements within the namespace formed by the splittable element that are not themselves splittable must have unique names. (This error can also occur if an XML file is specified multiple times on the command line).</TEXT>
+    </MESSAGE>
+    <COUNT>
+      <ERROR>1</ERROR>
+      <WARNING>0</WARNING>
+      <INFO>0</INFO>
+    </COUNT>
+  </MESSAGES>
+</RTEGEN>

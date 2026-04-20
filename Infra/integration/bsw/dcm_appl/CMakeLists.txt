@@ -1,0 +1,88 @@
+# add source and header files when compiling the given target.
+# although it is not necessary to add header files, we also do that for easing the management of IDE.
+target_sources(${CURRENT_EXE_NAME}
+    PUBLIC
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_CheckEncryptionCompressionMethod.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_ConfirmationRespPend.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmCancelPagedBufferProcessing.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmCheckCDTCRecord.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmCheckControlMaskAndState.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmCheckRdbiResponseLength.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmCheckRoutineControlOptionRecord.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmCheckSeed.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmCheckWDBIReqLen.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmClearRoeEventInformation.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmCommControlConditionCheck.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmComModeError.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmConfirmation.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmConfirmationRDPI.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmConfirmation_DcmNegResp.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmConfirmation_GeneralReject.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmControlDtcSettingEnableStatus.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmCopyRxData.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmEcuResetPreparation.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmGetNRCForMinLengthCheck.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmGetP2Timings.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmGetPermissionForMemoryAccess_u8.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmGetPermTxWarmResp.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmGetRemainingResponseLength.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmGetROEDidInfo.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmGetRoeDTCInfo.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmGetRxPermission.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmGetSesChgPermission.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmGetStoreType.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmGetUpdatedDelayForPowerOn.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmGetUpdatedDelayTime.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmIndicationFuncTpr.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmIsComModeDefault.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmMemSizeCheckForTransferData.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmModifyResponse.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmNotification.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmReadDataNRC.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmReadDddiFromNvM.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmRespWarmInit.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmSecaInvalidKey.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmSecaValidKey.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmSecurityLevelLocked.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmSesCtrlChangeIndication.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmSetUpRoeEvent.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmStartOfReception.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmStartProtocol.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmStopProtocol.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmStoreRespForJump.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmStoreROEcycleCounter.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmStoreRoeDidInfo.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmStoreRoeDTCInfo.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmSwitchCommunicationControl.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmTransferDataCheckPermission.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmUpdateRxTable.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DcmWriteOrClearDddiInNvM.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_Dcm_CheckUsedCore.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_Dcm_ProcessRequestUpload.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_Dcm_ReadMemory.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_Dcm_SetProgConditions.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DDDI_Read_Memory_Condition.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_DisableDTCSetting.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_EnableDTCSetting.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_Init.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_ManufacturerNotification.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_OBD_Mode04.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_P3TimeoutIndication.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_Switch_DcmBootLoaderReset.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_Switch_DcmDriveToDriveReset.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_Switch_DcmEcuReset.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_Switch_DcmExecuteDscReset.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_Switch_DcmExecuteReset.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_Switch_DcmResponseOnEvent.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_Switch_DcmSysSupplierReset.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_UserCommCtrlReEnableModeRuleService.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_UserDIDModeRuleService.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_UserDTCSettingEnableModeRuleService.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_UserMemoryRangeModeRuleService.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_UserRIDModeRuleService.c
+        ${CMAKE_CURRENT_LIST_DIR}/DcmAppl_UserSubServiceModeRuleService.c
+)
+
+# add current directory to the compiler included directories when compiling the given target.
+target_include_directories(${CURRENT_EXE_NAME} PUBLIC "${CMAKE_CURRENT_LIST_DIR}")
+

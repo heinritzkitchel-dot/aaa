@@ -1,0 +1,54 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Bootloader\sleepm\src\Sleep_Main.c
+b"In file included from output\\inc/CanTrcv_Cfg.h:1:0,
+                 from output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:45,
+                 from output\\inc/BSW_Trcv1145.h:1,
+                 from Bootloader\\sleepm\\src\\Sleep_Main.c:31:
+output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:275:67: error: unknown type name 'CanTrcv_TrcvModeType'
+ typedef Std_ReturnType (*CanTrcv_SetOpMode_t) (uint8 Transceiver, CanTrcv_TrcvModeType OpMode);
+                                                                   ^
+output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:276:67: error: unknown type name 'CanTrcv_TrcvModeType'
+ typedef Std_ReturnType (*CanTrcv_GetOpMode_t) (uint8 Transceiver, CanTrcv_TrcvModeType * OpMode);
+                                                                   ^
+output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:277:72: error: unknown type name 'CanTrcv_TrcvWakeupReasonType'
+ typedef Std_ReturnType (*CanTrcv_GetBusWuReason_t) (uint8 Transceiver, CanTrcv_TrcvWakeupReasonType * reason);
+                                                                        ^
+output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:278:71: error: unknown type name 'CanTrcv_TrcvWakeupModeType'
+ typedef Std_ReturnType (*CanTrcv_SetWakeupMode_t) (uint8 Transceiver, CanTrcv_TrcvWakeupModeType TrcvWakeupMode);
+                                                                       ^
+output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:284:5: error: unknown type name 'CanTrcv_SetOpMode_t'
+     CanTrcv_SetOpMode_t         SetOpMode;
+     ^
+output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:285:5: error: unknown type name 'CanTrcv_GetOpMode_t'
+     CanTrcv_GetOpMode_t         GetOpMode;
+     ^
+output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:286:5: error: unknown type name 'CanTrcv_GetBusWuReason_t'
+     CanTrcv_GetBusWuReason_t    GetBusWuReason;
+     ^
+output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:287:5: error: unknown type name 'CanTrcv_SetWakeupMode_t'
+     CanTrcv_SetWakeupMode_t     SetWakeupMode;
+     ^
+output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:373:5: error: unknown type name 'CanTrcv_TrcvModeType'
+     CanTrcv_TrcvModeType        InitState;                /* see defines */
+     ^
+In file included from output\\inc/CanTrcv_Cfg.h:1:0,
+                 from output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:45,
+                 from output\\inc/BSW_Trcv1145.h:1,
+                 from Bootloader\\sleepm\\src\\Sleep_Main.c:31:
+output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:456:14: error: unknown type name 'CanTrcv_TrcvModeType'
+ extern const CanTrcv_TrcvModeType CanTrcv_Dio_GetModeArray_st[];
+              ^
+"
+===================
+None
+===================
+Compiling Ecu\Os\src\Os_Tasks.c
+scons: *** [output\objs\Bootloader\sleepm\Sleep_Main.o] Error 1
+b"Ecu\\Os\\src\\Os_Tasks.c: In function 'OsTask_1ms':
+Ecu\\Os\\src\\Os_Tasks.c:97:5: warning: implicit declaration of function 'Fls_17_Dmu_MainFunction' [-Wimplicit-function-declaration]
+     Fls_MainFunction(); 
+     ^
+Ecu\\Os\\src\\Os_Tasks.c:97:5: warning: nested extern declaration of 'Fls_17_Dmu_MainFunction' [-Wnested-externs]
+"
+scons: building terminated because of errors.

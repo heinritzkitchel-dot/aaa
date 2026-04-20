@@ -1,0 +1,409 @@
+You can call this functions from the FBL for using the HSM features in your implementation.
+
+ 
+
+typedef enum
+
+{
+
+    ERR_OK = 0,
+
+    ERR_OPERATION_FAIL = 1,
+
+    ERR_VERIFY_FAIL = 2,
+
+} ErrorT;
+
+ 
+
+/* Functions during Secure Booting */
+
+ 
+
+/*
+
+    Function to initialize the Secure Booting feature with HSM.
+
+    Has to be called firstly.
+
+   
+
+    ERR_OK = HSM has started and is ready for Secure Booting
+
+    ERR_OPERATION_FAIL = Boot process can not continue
+
+*/
+
+ErrorT Security_BootInit(void);
+
+ 
+
+/*
+
+    Function to verify a specific software part
+
+ 
+
+    Preconditions:
+
+    - BootInit has to be called and return with OK
+
+ 
+
+    Properties:
+
+    - Function is not reentrant
+
+    - Function is synchronous
+
+ 
+
+    ERR_OK = Verification was successful
+
+    ERR_VERIFY_FAIL = Verification failed
+
+    ERR_OPERATION_FAIL = Verification could not be executed
+
+*/
+
+ErrorT Security_BootVerifySoftware(uint32 id);
+
+ 
+
+/*
+
+    Function to update the information for software verification.
+
+    SHALL be called after every software update before marking the software part as valid.
+
+ 
+
+    Preconditions:
+
+    - BootInit has to be called and return with OK
+
+ 
+
+    Properties:
+
+    - Function is not reentrant
+
+    - Function is synchronous
+
+ 
+
+    ERR_OK = Information for verification was successfully updated
+
+    ERR_OPERATION_FAIL = Information could not be updated, the update process SHALL be aborted
+
+*/
+
+ErrorT Security_BootUpdateSoftware(uint32 id, uint32 address, uint32 size);
+
+ 
+
+/*
+
+    Function to un-initialize the Secure Booting feature with HSM.
+
+    Has to be called before jumping out of FBL.
+
+   
+
+    ERR_OK = FBL can be left
+
+    ERR_OPERATION_FAIL = Boot process can not continue
+
+*/
+
+ErrorT Security_BootDeInit(void);
+
+ 
+
+/* Functions during Secure Updating */
+
+ 
+
+/*
+
+    Function to initialize the Secure Updating feature with HSM.
+
+    Has to be called firstly.
+
+   
+
+    ERR_OK = HSM has started and is ready for Secure Updating
+
+    ERR_OPERATION_FAIL = Boot process can not continue
+
+*/
+
+ErrorT Security_UpdateInit(void);
+
+ 
+
+/*
+
+    Function to calculate the SM3 hash for a given data block
+
+ 
+
+    Preconditions:
+
+    - UpdateInit has to be called and return with OK
+
+    - digest buffer is 32 byte large
+
+ 
+
+    Properties:
+
+    - Function is not reentrant
+
+    - Function is synchronous
+
+ 
+
+    ERR_OK = Calculation was successful (digest is valid)
+
+    ERR_OPERATION_FAIL = Calculation could not be executed (digest is not valid)
+
+*/
+
+ErrorT Security_UpdateHash_SM3(const uint8* data, uint32 size, uint8* digest);
+
+ 
+
+/*
+
+    Function to calculate the SHA256 hash for a given data block
+
+ 
+
+    Preconditions:
+
+    - UpdateInit has to be called and return with OK
+
+    - digest buffer is 32 byte large
+
+ 
+
+    Properties:
+
+    - Function is not reentrant
+
+    - Function is synchronous
+
+ 
+
+    ERR_OK = Calculation was successful (digest is valid)
+
+    ERR_OPERATION_FAIL = Calculation could not be executed (digest is not valid)
+
+*/
+
+ErrorT Security_UpdateHash_SHA256(const uint8* data, uint32 size, uint8* digest);
+
+ 
+
+/*
+
+    Function to verify a SM2 signature
+
+ 
+
+    Preconditions:
+
+    - UpdateInit has to be called and return with OK
+
+    - signature buffer is 32 byte large
+
+ 
+
+    Properties:
+
+    - Function is not reentrant
+
+    - Function is synchronous
+
+ 
+
+    ERR_OK = Verification was successful
+
+    ERR_VERIFY_FAIL = Verification failed
+
+    ERR_OPERATION_FAIL = Verification could not be executed
+
+*/
+
+ErrorT Security_UpdateSignVerify_SM2(const uint8* data, uint32 size, const uint8* signature);
+
+ 
+
+/*
+
+    Function to verify a SHA256 signature
+
+ 
+
+    Preconditions:
+
+    - UpdateInit has to be called and return with OK
+
+    - signature buffer is 32 byte large
+
+ 
+
+    Properties:
+
+    - Function is not reentrant
+
+    - Function is synchronous
+
+ 
+
+    ERR_OK = Verification was successful
+
+    ERR_VERIFY_FAIL = Verification failed
+
+    ERR_OPERATION_FAIL = Verification could not be executed
+
+*/
+
+ErrorT Security_UpdateSignVerify_RSA(const uint8* data, uint32 size, const uint8* signature);
+
+ 
+
+/*
+
+    Function to set the key used for ECC based signature verification
+
+ 
+
+    Preconditions:
+
+    - UpdateInit has to be called and return with OK
+
+ 
+
+    Properties:
+
+    - Function is not reentrant
+
+    - Function is synchronous
+
+ 
+
+    ERR_OK = Key was saved and can be used with Verify API
+
+    ERR_OPERATION_FAIL = Key was not saved and Verify API can not be used
+
+*/
+
+ErrorT Security_SetSignVerifyKeyECC(const uint8* key, uint32 size);
+
+ 
+
+/*
+
+    Function to set the key used for RSA based signature verification
+
+ 
+
+    Preconditions:
+
+    - UpdateInit has to be called and return with OK
+
+ 
+
+    Properties:
+
+    - Function is not reentrant
+
+    - Function is synchronous
+
+ 
+
+    ERR_OK = Key was saved and can be used with Verify API
+
+    ERR_OPERATION_FAIL = Key was not saved and Verify API can not be used
+
+*/
+
+ErrorT Security_SetSignVerifyKeyRSA(const uint8* modulus, uint32 size, uint32 exponent);
+
+ 
+
+/*
+
+    Function to un-initialize the Secure Updating feature with HSM.
+
+    Has to be called before jumping out of FBL.
+
+   
+
+    ERR_OK = FBL can be left
+
+    ERR_OPERATION_FAIL = Boot process can not continue
+
+*/
+
+ErrorT Security_UpdateDeInit(void);
+
+ 
+
+ 
+/* Psuedo Code only, real implementation need to be designed on customer requrements and tested for them */
+
+/* Must be called for every boot */
+static void ExampleBoot()
+{
+    ErrorT error;
+
+    error = Security_BootInit();
+
+    if (ERR_OK != error)
+    {
+        return;
+    }
+
+    error = Security_BootVerifySoftware(1);
+
+    if (ERR_OK != error)
+    {
+        return;
+    }
+
+    error = Security_BootDeInit();
+
+    if (ERR_OK != error)
+    {
+        return;
+    }
+
+    JumpToApp();
+}
+
+/* Must be called once on ECU Initialization and again for every Firmware Update */
+static void ExampleBootSetup()
+{
+    ErrorT error;
+
+    error = Security_BootInit();
+
+    if (ERR_OK != error)
+    {
+        return;
+    }
+
+    /* Call with correct address/size */
+    /* Can be called multiple times with different ID to add multiple parts */
+    error = Security_BootUpdateSoftware(1, 0x80000000, 0x4000);
+
+    if (ERR_OK != error)
+    {
+        return;
+    }
+
+    SetAppValid(); /* APP is only usable if everything before passed */
+}

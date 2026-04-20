@@ -1,0 +1,103 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Bootloader\sleepm\src\BSW_Trcv1145.c
+Compiling Bsw\source\CanSM\src\CanSM_GetCurrentComMode.c
+Compiling Bsw\source\CanSM\src\CanSM_GetVersionInfo.c
+Compiling Bsw\source\CanSM\src\CanSM_Init.c
+Compiling Bsw\source\CanSM\src\CanSM_InternalStateTransition.c
+Compiling Bsw\source\CanSM\src\CanSM_Main.c
+Compiling Bsw\source\CanSM\src\CanSM_NetworkModes.c
+Compiling Bsw\source\CanSM\src\CanSM_RequestComMode.c
+b"In file included from output\\inc/BSW_Trcv1145.h:1:0,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:42:
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:76:14: warning: 'Exetendcan_flag' initialized and declared 'extern'
+ extern uint8 Exetendcan_flag=0;
+              ^
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:77:16: warning: 'gSBC_bStandbyReqFlag' initialized and declared 'extern'
+ extern boolean gSBC_bStandbyReqFlag=0;
+                ^
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:78:16: warning: 'gCan_bSetTrcv_sleep_flg' initialized and declared 'extern'
+ extern boolean gCan_bSetTrcv_sleep_flg=0;
+                ^
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:79:16: warning: 'gSBC_bwaiTrcvSleep_flag' initialized and declared 'extern'
+ extern boolean gSBC_bwaiTrcvSleep_flag=0;
+                ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:75:7: error: redefinition of 'Exetendcan_flag'
+ uint8 Exetendcan_flag=0;
+       ^
+In file included from output\\inc/BSW_Trcv1145.h:1:0,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:42:
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:76:14: note: previous definition of 'Exetendcan_flag' was here
+ extern uint8 Exetendcan_flag=0;
+              ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:76:9: error: redefinition of 'gSBC_bStandbyReqFlag'
+ boolean gSBC_bStandbyReqFlag=0;
+         ^
+In file included from output\\inc/BSW_Trcv1145.h:1:0,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:42:
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:77:16: note: previous definition of 'gSBC_bStandbyReqFlag' was here
+ extern boolean gSBC_bStandbyReqFlag=0;
+                ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:77:9: error: redefinition of 'gCan_bSetTrcv_sleep_flg'
+ boolean gCan_bSetTrcv_sleep_flg=0;
+         ^
+In file included from output\\inc/BSW_Trcv1145.h:1:0,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:42:
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:78:16: note: previous definition of 'gCan_bSetTrcv_sleep_flg' was here
+ extern boolean gCan_bSetTrcv_sleep_flg=0;
+                ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:78:9: error: redefinition of 'gSBC_bwaiTrcvSleep_flag'
+ boolean gSBC_bwaiTrcvSleep_flag=0;
+         ^
+In file included from output\\inc/BSW_Trcv1145.h:1:0,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:42:
+output\\inc/..\\..\\Bootloader\\sleepm\\include\\BSW_Trcv1145.h:79:16: note: previous definition of 'gSBC_bwaiTrcvSleep_flag' was here
+ extern boolean gSBC_bwaiTrcvSleep_flag=0;
+                ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c: In function 'ComC_Tja1145_SpiSyncTransmit':
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:116:23: warning: passing argument 2 of 'Spi_SetupEB' from incompatible pointer type
+  Spi_SetupEB(Channel, (const uint16* const)&(ComC_Tja1145_SpiCmdBuf), (const uint16* const)&(ComC_Tja1145_SpiReadBuf), 1U);
+                       ^
+In file included from output\\inc/Spi.h:1:0,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:29,
+                 from output\\inc/CanTrcv_Cfg.h:1,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\api\\CanTrcv.h:14,
+                 from output\\inc/CanTrcv.h:1,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:41:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\inc\\Spi.h:813:23: note: expected 'const Spi_DataBufferType * const' but argument is of type 'const short unsigned int *'
+ extern Std_ReturnType Spi_SetupEB
+                       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:116:71: warning: passing argument 3 of 'Spi_SetupEB' from incompatible pointer type
+  Spi_SetupEB(Channel, (const uint16* const)&(ComC_Tja1145_SpiCmdBuf), (const uint16* const)&(ComC_Tja1145_SpiReadBuf), 1U);
+                                                                       ^
+In file included from output\\inc/Spi.h:1:0,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:29,
+                 from output\\inc/CanTrcv_Cfg.h:1,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\api\\CanTrcv.h:14,
+                 from output\\inc/CanTrcv.h:1,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:41:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\inc\\Spi.h:813:23: note: expected 'const Spi_DataBufferType * const' but argument is of type 'const short unsigned int *'
+ extern Std_ReturnType Spi_SetupEB
+                       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c: In function 'CAN_TrcvSleepReq':
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:265:4: warning: implicit declaration of function 'SBC_GoTONormal' [-Wimplicit-function-declaration]
+    SBC_GoTONormal();
+    ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:265:4: warning: nested extern declaration of 'SBC_GoTONormal' [-Wnested-externs]
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:268:4: warning: implicit declaration of function 'SBC_DisableWD' [-Wimplicit-function-declaration]
+    SBC_DisableWD();
+    ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:268:4: warning: nested extern declaration of 'SBC_DisableWD' [-Wnested-externs]
+"
+===================
+None
+===================
+scons: *** [output\objs\Bootloader\sleepm\BSW_Trcv1145.o] Error 1
+b''
+b''
+b''
+b''
+b''
+b''
+b''
+scons: building terminated because of errors.

@@ -1,0 +1,13 @@
+20250824 HDU260 V1.0
+1、HDU260初版Boot，base NPC2；
+
+20250916 HDU260 V1.0 Release
+1、满足大众刷新流程；
+2、满足Dpst物流数据；
+3、FlashDriver从代码中分离出来；
+
+20251106 HDU260 V2.0 Special for ETK
+1、ETK需求，关信息安全；
+
+20251113 HDU260 V2.0 Special for ETK
+1、ETK boot，修改F180物流数据；

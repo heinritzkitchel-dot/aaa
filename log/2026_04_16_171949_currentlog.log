@@ -1,0 +1,1317 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Bootloader\bootm\src\FBL_BootM.c
+Compiling Bootloader\imagem\src\ImageM.c
+Compiling Bootloader\imagem\src\ImageM_FlashPort.c
+Compiling Bootloader\imagem\src\ImageM_ImageContext.c
+Compiling Bootloader\imagem\src\ImageM_ImageDualBank.c
+Compiling Bootloader\imagem\src\ImageM_ImageHeader.c
+Compiling Bootloader\imagem\src\ImageM_ImageUpdate.c
+Compiling Bootloader\imagem\src\ImageM_ImageUpdateByScratch.c
+b"Bootloader\\imagem\\src\\ImageM_ImageContext.c: In function 'ImageM_ImageBlockWrite':
+Bootloader\\imagem\\src\\ImageM_ImageContext.c:285:13: warning: implicit declaration of function 'ImageM_FlashDrv_RamCopy' [-Wimplicit-function-declaration]
+             retVal = ImageM_FlashDrv_RamCopy(&pvBlockStream, pData, len, offset);
+             ^
+Bootloader\\imagem\\src\\ImageM_ImageContext.c:285:13: warning: nested extern declaration of 'ImageM_FlashDrv_RamCopy' [-Wnested-externs]
+"b"Bootloader\\bootm\\src\\FBL_BootM.c: In function 'Fbl_BootM_IsAppValid':
+Bootloader\\bootm\\src\\FBL_BootM.c:291:67: warning: passing argument 2 of 'Fbl_SecM_SWDL_ReadSwIntegrityStatus' from incompatible pointer type
+         (void) Fbl_SecM_SWDL_ReadSwIntegrityStatus(Get_ActiveBank,&SwIntegrityStatus);
+                                                                   ^
+In file included from output\\inc/SAIC_SecM_SWDL.h:1:0,
+                 from output\\inc/..\\..\\Ecu\\DataM_MetadataInfos\\DataM_MetaDataInfos.h:27,
+                 from output\\inc/DataM_MetaDataInfos.h:1,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM_FlashArea.h:30,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM_Config.h:27,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM_ImageUpdatePriv.h:27,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM.h:27,
+                 from output\\inc/ImageM.h:1,
+                 from Bootloader\\bootm\\src\\FBL_BootM.c:28:
+output\\inc/..\\..\\Ecu\\SecM\\inc\\SAIC_SecM_SWDL.h:208:23: note: expected 'enum eSwIntegrityStatusTypes *' but argument is of type 'enum eSwValidFlagStatusTypes *'
+ extern Std_ReturnType Fbl_SecM_SWDL_ReadSwIntegrityStatus(tSwapBankTypes bank,eSwIntegrityStatusTypes *Status);
+                       ^
+Bootloader\\bootm\\src\\FBL_BootM.c: In function 'Fbl_BootM_CheckForApplication':
+Bootloader\\bootm\\src\\FBL_BootM.c:361:17: warning: implicit declaration of function 'Can_17_McmCan_DeInit' [-Wimplicit-function-declaration]
+                 Can_17_McmCan_DeInit();
+                 ^
+Bootloader\\bootm\\src\\FBL_BootM.c:361:17: warning: nested extern declaration of 'Can_17_McmCan_DeInit' [-Wnested-externs]
+"b"Bootloader\\imagem\\src\\ImageM_ImageUpdate.c:54:14: warning: 'ImageM_ImageUpdate_Prv_ValidateSwapType' used but never defined
+ static uint8 ImageM_ImageUpdate_Prv_ValidateSwapType(ImageM_ImageUpdateStateType *UpdateStatePtr); /* PRQA S 3447 */
+              ^
+Bootloader\\imagem\\src\\ImageM_ImageUpdate.c:81:16: warning: 'ImageM_ImageUpdate_Prv_UpdateTrustedTable' defined but not used [-Wunused-function]
+ Std_ReturnType ImageM_ImageUpdate_Prv_UpdateTrustedTable(ImageM_ImageUpdateStateType *UpdateStatePtr)           /* PRQA S 3673, 1505 */
+                ^
+Bootloader\\imagem\\src\\ImageM_ImageUpdate.c:93:16: warning: 'ImageM_ImageUpdate_Prv_DeleteTrustedTable' defined but not used [-Wunused-function]
+ Std_ReturnType ImageM_ImageUpdate_Prv_DeleteTrustedTable(ImageM_ImageUpdateStateType *UpdateStatePtr)               /* PRQA S 3673 */
+                ^
+"b''
+b''
+b''
+b"Bootloader\\imagem\\src\\ImageM_FlashPort.c:149:15: warning: 'ImageM_FlashPort_ConvertAddrToNonCached' defined but not used [-Wunused-function]
+ static uint32 ImageM_FlashPort_ConvertAddrToNonCached(uint32 Addr)
+               ^
+"b''
+
+
+
+
+Compiling Bootloader\imagem\src\ImageM_StreamFlash.c
+Compiling Bootloader\imagem\src\ImageM_UcbPort.c
+Compiling Bootloader\progm\src\FBL_ProgM.c
+Compiling Bootloader\sbcm\src\BSW_PwrMng.c
+Compiling Bootloader\sbcm\src\BSW_SBC_Fbl_Init.c
+Compiling Bootloader\sbcm\src\BSW_SBC_Lib.c
+Compiling Bootloader\sleepm\src\BSW_Trcv1145.c
+Compiling Bootloader\sleepm\src\Sleep_Main.c
+b"Bootloader\\sbcm\\src\\BSW_PwrMng.c:123:13: warning: 'PwrMng_EnableDFW_ISC' defined but not used [-Wunused-function]
+ static void PwrMng_EnableDFW_ISC(void)
+             ^
+Bootloader\\sbcm\\src\\BSW_PwrMng.c:134:13: warning: 'PwrMng_EnableDFW' defined but not used [-Wunused-function]
+ static void PwrMng_EnableDFW(void)
+             ^
+"
+b''
+b'Bootloader\\sbcm\\src\\BSW_SBC_Fbl_Init.c:55:1: warning: "/*" within comment [-Wcomment]
+ /**    avoid bist failure due to previous flag ;Clear the relevant registers before  bist    **/                   
+ ^
+'
+b''
+b''
+b''
+b"Bootloader\\sleepm\\src\\BSW_Trcv1145.c: In function 'ComC_Tja1145_SpiSyncTransmit':
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:116:23: warning: passing argument 2 of 'Spi_SetupEB' from incompatible pointer type
+  Spi_SetupEB(Channel, (const uint16* const)&(ComC_Tja1145_SpiCmdBuf), (const uint16* const)&(ComC_Tja1145_SpiReadBuf), 1U);
+                       ^
+In file included from output\\inc/Spi.h:1:0,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:29,
+                 from output\\inc/CanTrcv_Cfg.h:1,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\api\\CanTrcv.h:14,
+                 from output\\inc/CanTrcv.h:1,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:41:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\inc\\Spi.h:813:23: note: expected 'const Spi_DataBufferType * const' but argument is of type 'const short unsigned int *'
+ extern Std_ReturnType Spi_SetupEB
+                       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:116:71: warning: passing argument 3 of 'Spi_SetupEB' from incompatible pointer type
+  Spi_SetupEB(Channel, (const uint16* const)&(ComC_Tja1145_SpiCmdBuf), (const uint16* const)&(ComC_Tja1145_SpiReadBuf), 1U);
+                                                                       ^
+In file included from output\\inc/Spi.h:1:0,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:29,
+                 from output\\inc/CanTrcv_Cfg.h:1,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\api\\CanTrcv.h:14,
+                 from output\\inc/CanTrcv.h:1,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:41:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\inc\\Spi.h:813:23: note: expected 'const Spi_DataBufferType * const' but argument is of type 'const short unsigned int *'
+ extern Std_ReturnType Spi_SetupEB
+                       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c: In function 'CAN_TrcvSleepReq':
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:265:4: warning: implicit declaration of function 'SBC_GoTONormal' [-Wimplicit-function-declaration]
+    SBC_GoTONormal();
+    ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:265:4: warning: nested extern declaration of 'SBC_GoTONormal' [-Wnested-externs]
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:268:4: warning: implicit declaration of function 'SBC_DisableWD' [-Wimplicit-function-declaration]
+    SBC_DisableWD();
+    ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:268:4: warning: nested extern declaration of 'SBC_DisableWD' [-Wnested-externs]
+"
+Compiling Bsw\source\CanIf\src\CanIf_Baudrate.c
+Compiling Bsw\source\CanIf\src\CanIf_Controller.c
+Compiling Bsw\source\CanIf\src\CanIf_GetTxConfirmationState.c
+Compiling Bsw\source\CanIf\src\CanIf_GetVersionInfo.c
+Compiling Bsw\source\CanIf\src\CanIf_Init.c
+Compiling Bsw\source\CanIf\src\CanIf_PduMode.c
+Compiling Bsw\source\CanIf\src\CanIf_Prv.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_Prv_Buffer.c
+b''
+b''
+b''
+Compiling Bsw\source\CanIf\src\CanIf_Rb_Apis.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_ReadNotifStatus.c
+b''
+b''
+Compiling Bsw\source\CanIf\src\CanIf_ReadRxPduData.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_RxIndication.c
+Compiling Bsw\source\CanIf\src\CanIf_SetDynamicTxId.c
+Compiling Bsw\source\CanIf\src\CanIf_Shared.c
+Compiling Bsw\source\CanIf\src\CanIf_Transceiver.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_Transmit.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_TriggerTransmit.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_TxConfirmation.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_Wakeup.c
+b''
+b''
+b''
+Compiling Bsw\source\CanIf\src\CanIf_XCore.c
+b''
+b''
+Compiling Bsw\source\CanSM\src\CanSM_CheckTransceiverWakeFlagIndication.c
+Compiling Bsw\source\CanSM\src\CanSM_ClearTrcvWufFlagIndication.c
+Compiling Bsw\source\CanSM\src\CanSM_ConfirmPnAvailability.c
+Compiling Bsw\source\CanSM\src\CanSM_ControllerBusoff.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_ControllerModeIndication.c
+b''
+b''
+Compiling Bsw\source\CanSM\src\CanSM_GetCurrentComMode.c
+Compiling Bsw\source\CanSM\src\CanSM_GetVersionInfo.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_Init.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_InternalStateTransition.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_Main.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_NetworkModes.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_RequestComMode.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_SetBaudrate.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_SetEcuPassive.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_StartWakeupSource.c
+b''
+b''
+b''
+Compiling Bsw\source\CanSM\src\CanSM_StopWakeupSource.c
+Compiling Bsw\source\CanSM\src\CanSM_TransceiverModeIndication.c
+Compiling Bsw\source\CanSM\src\CanSM_TxTimeoutException.c
+b''
+b''
+Compiling Bsw\source\CanTp\src\CanTp.c
+Compiling Bsw\source\CanTp\src\CanTp_Prv.c
+b''
+b''
+Compiling Bsw\source\CanTrcv\src\CanTrcv.c
+b''
+b''
+b''
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_BootLoader.c
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_ConfirmRespPend.c
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_GetKwpTimingValues.c
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_PrepareKwpTimingValues.c
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_RestartP3Timer.c
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_RestoreSecaTimer.c
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_SetKwpDefaultTimingValues.c
+b"Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_SetOpMode_TJA1145':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:997:13: warning: implicit declaration of function 'CanIf_ConfirmPnAvailability' [-Wimplicit-function-declaration]
+             CanIf_ConfirmPnAvailability(Transceiver);
+             ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:997:13: warning: nested extern declaration of 'CanIf_ConfirmPnAvailability' [-Wnested-externs]
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_CheckWakeFlag':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:2782:13: warning: implicit declaration of function 'CanIf_CheckTrcvWakeFlagIndication' [-Wimplicit-function-declaration]
+             CanIf_CheckTrcvWakeFlagIndication(Transceiver);
+             ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:2782:13: warning: nested extern declaration of 'CanIf_CheckTrcvWakeFlagIndication' [-Wnested-externs]
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_ClearTrcvWufFlag':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:3301:17: warning: implicit declaration of function 'CanIf_ClearTrcvWufFlagIndication' [-Wimplicit-function-declaration]
+                 CanIf_ClearTrcvWufFlagIndication(Transceiver);
+                 ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:3301:17: warning: nested extern declaration of 'CanIf_ClearTrcvWufFlagIndication' [-Wnested-externs]
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_WaitUs':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:3392:11: warning: 'CurrentTimerValue_o' is used uninitialized in this function [-Wuninitialized]
+         if(CurrentTimerValue_o == OldTimerValue)
+           ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_SetTransceiverMode_Dio':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:3442:16: warning: 'CanTrcv_StateChangeTime_o' may be used uninitialized in this function [-Wmaybe-uninitialized]
+     DiffTime_o = (CurrentTime_o - StartTime_o) ;
+                ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:789:25: note: 'CanTrcv_StateChangeTime_o' was declared here
+     CanTrcv_Cfg_Tick_to CanTrcv_StateChangeTime_o;
+                         ^
+"
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_SetKwpTimingValues.c
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_SetP3MaxMonitoring.c
+b''
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreDslDsd\DcmCore_DslDsd_WarmStart.c
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreLib\DcmCore_DslDsd_InternalApi.c
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreLib\DcmCore_DslDsd_SignalLib.c
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreMain\DcmCore_Main.c
+b''
+Compiling Bsw\source\Dcm\src\DcmCore\DcmCoreMain\DcmCore_Main_Init.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspLib\DcmDspUds_Memaddress_Calc.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspObd\DcmDspObd_Mode1.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspObd\DcmDspObd_Mode2.c
+b''
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspObd\DcmDspObd_Mode37A.c
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspObd\DcmDspObd_Mode4.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspObd\DcmDspObd_Mode6.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspObd\DcmDspObd_Mode8.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspObd\DcmDspObd_Mode9.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_CC.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Cdi.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Cdtcs.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Dddi.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Did_Support.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Dsc.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Er.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_GetVIN.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Iocbi.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rc.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdbi.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdpi.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc.c
+b''
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_GetFreezeFrameDataByRecord.c
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_RepDTCFaultDetectionCounter.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_RepFailedDTC.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_RepNumDTCByStatusMask.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_ReportDTCBySevMaskRec.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_ReportDTCSnapshotRecId.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_ReportExtendedDataRecordByDTC.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_ReportSnapshotRecordByDTC.c
+b"Bsw\\source\\Dcm\\src\\DcmDsp\\DcmDspUds\\DcmDspUds_Rdbi.c: In function 'Dcm_DspGetTotalLengthOfDIDs_en':
+Bsw\\source\\Dcm\\src\\DcmDsp\\DcmDspUds\\DcmDspUds_Rdbi.c:259:31: warning: variable 'ptrDidConfig' set but not used [-Wunused-but-set-variable]
+     const Dcm_DIDConfig_tst * ptrDidConfig;
+                               ^
+Bsw\\source\\Dcm\\src\\DcmDsp\\DcmDspUds\\DcmDspUds_Rdbi.c: In function 'Dcm_GetData_en':
+Bsw\\source\\Dcm\\src\\DcmDsp\\DcmDspUds\\DcmDspUds_Rdbi.c:1261:46: warning: variable 'ptrControlSigConfig' set but not used [-Wunused-but-set-variable]
+     const Dcm_SignalDIDSubStructConfig_tst * ptrControlSigConfig;
+                                              ^
+"
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_RepSeverityOfDTC.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rdtc_RepSuppDTC.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_RequestDownload.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_RequestTransferExit.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_RequestUpload.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Rmba.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Roe.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Seca.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Seca_ChgSecurity.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Seca_RestoreDelayCount.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Seca_SecurityIni.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Tp.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_TransferData.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Uds_Did_F186.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Wdbi.c
+b''
+Compiling Bsw\source\Dcm\src\DcmDsp\DcmDspUds\DcmDspUds_Wmba.c
+b''
+b''
+Compiling Bsw\source\Dcm\src\Dsd\Dcm_Dsd_Lib.c
+Compiling Bsw\source\Dcm\src\Dsd\Dcm_Dsd_Rdpi.c
+b''
+Compiling Bsw\source\Dcm\src\Dsd\Dcm_Dsd_Roe.c
+b''
+Compiling Bsw\source\Dcm\src\Dsd\Dcm_Dsd_StateMachine.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_CancelTransmit.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_ComMInteraction.c
+b"Bsw\\source\\Dcm\\src\\DcmDsp\\DcmDspUds\\DcmDspUds_Wdbi.c: In function 'Dcm_Prv_WDBIINIT_Pending':
+Bsw\\source\\Dcm\\src\\DcmDsp\\DcmDspUds\\DcmDspUds_Wdbi.c:65:34: warning: variable 'dataNegResCode' set but not used [-Wunused-but-set-variable]
+     Dcm_NegativeResponseCodeType dataNegResCode;
+                                  ^
+"
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_CopyRxData.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_CopyTxData.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_OBDStateMachine.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_PagedBuffer.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_Protocol.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_RxIndication.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_Security.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_Session.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_StartOfReception.c
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_StateMachine.c
+b''
+b''
+Compiling Bsw\source\Dcm\src\Dsl\Dcm_Dsl_TxResponse.c
+b''
+Compiling Bsw\source\Fee\src\Fee_Config.c
+Compiling Bsw\source\Fee\src\Fee_Dbg.c
+b''
+Compiling Bsw\source\Fee\src\Fee_Job.c
+b''
+Compiling Bsw\source\Fee\src\Fee_Lib.c
+b"Bsw\\source\\Dcm\\src\\Dsl\\Dcm_Dsl_Session.c: In function 'Dcm_Prv_SetNonDefaultSesCtrlType':
+Bsw\\source\\Dcm\\src\\Dsl\\Dcm_Dsl_Session.c:91:12: warning: variable 'sessionMask_u32' set but not used [-Wunused-but-set-variable]
+     uint32 sessionMask_u32 = 0u;
+            ^
+"
+Compiling Bsw\source\Fee\src\Fee_Medium.c
+b''
+Compiling Bsw\source\Fee\src\Fee_Order.c
+b''
+Compiling Bsw\source\Fee\src\Fee_Proc.c
+b''
+b''
+Compiling Bsw\source\MemIf\src\MemIf.c
+Compiling Bsw\source\MemIf\src\MemIf_MainFunction.c
+b''
+Compiling Bsw\source\MemIf\src\MemIf_Rb_GetStatus.c
+b''
+Compiling Bsw\source\MemIf\src\MemIf_Rb_MainFunction.c
+b''
+Compiling Bsw\source\NvM\src\AuxiliaryRequests\Asynchronous\NvM_Rb_AuxInvalidateNvBlock.c
+b''
+Compiling Bsw\source\NvM\src\AuxiliaryRequests\Asynchronous\NvM_Rb_AuxReadBlock.c
+b''
+Compiling Bsw\source\NvM\src\AuxiliaryRequests\Asynchronous\NvM_Rb_AuxWriteBlock.c
+b''
+Compiling Bsw\source\NvM\src\AuxiliaryRequests\Synchronous\NvM_Rb_AuxGetDataIndex.c
+b''
+Compiling Bsw\source\NvM\src\AuxiliaryRequests\Synchronous\NvM_Rb_AuxGetErrorStatus.c
+b''
+Compiling Bsw\source\NvM\src\AuxiliaryRequests\Synchronous\NvM_Rb_AuxGetMigrationResult.c
+b''
+b"Bsw\\source\\MemIf\\src\\MemIf_Rb_MainFunction.c: In function 'MemIf_Rb_MainFunction':
+Bsw\\source\\MemIf\\src\\MemIf_Rb_MainFunction.c:170:9: warning: implicit declaration of function 'Fls_17_Dmu_MainFunction' [-Wimplicit-function-declaration]
+         Fls_MainFunction();
+         ^
+Bsw\\source\\MemIf\\src\\MemIf_Rb_MainFunction.c:170:9: warning: nested extern declaration of 'Fls_17_Dmu_MainFunction' [-Wnested-externs]
+"
+Compiling Bsw\source\NvM\src\AuxiliaryRequests\Synchronous\NvM_Rb_AuxSetDataIndex.c
+Compiling Bsw\source\NvM\src\Internal\BlockData\NvM_BlockData.c
+b''
+Compiling Bsw\source\NvM\src\Internal\Crc\NvM_Crc.c
+b''
+Compiling Bsw\source\NvM\src\Internal\CryptoServices\NvM_Crypto.c
+b''
+Compiling Bsw\source\NvM\src\Internal\CryptoServices\NvM_Csm.c
+b''
+Compiling Bsw\source\NvM\src\Internal\ErrorDetection\NvM_ErrorDetection.c
+b''
+b''
+Compiling Bsw\source\NvM\src\Internal\ExplicitSynchronization\NvM_ExplicitSynchronization.c
+Compiling Bsw\source\NvM\src\Internal\InternalBuffer\NvM_InternalBuffer.c
+b''
+b''
+Compiling Bsw\source\NvM\src\Internal\JobHandling\NvM_Job.c
+Compiling Bsw\source\NvM\src\Internal\JobHandling\NvM_JobInvalidate.c
+b''
+Compiling Bsw\source\NvM\src\Internal\JobHandling\NvM_JobMaintain.c
+b''
+Compiling Bsw\source\NvM\src\Internal\JobHandling\NvM_JobRead.c
+b''
+Compiling Bsw\source\NvM\src\Internal\JobHandling\NvM_JobRecalcRamBlkCrc.c
+b''
+Compiling Bsw\source\NvM\src\Internal\JobHandling\NvM_JobRestore.c
+b''
+b''
+Compiling Bsw\source\NvM\src\Internal\JobHandling\NvM_JobValidate.c
+Compiling Bsw\source\NvM\src\Internal\JobHandling\NvM_JobWrite.c
+b''
+Compiling Bsw\source\NvM\src\Internal\JobResource\NvM_JobResource.c
+b''
+Compiling Bsw\source\NvM\src\Internal\MemIf\NvM_MemIf.c
+b''
+Compiling Bsw\source\NvM\src\Internal\Monitoring\NvM_Rb_WriteMon.c
+b''
+Compiling Bsw\source\NvM\src\Internal\ProcessMultiBlock\NvM_ProcessMultiBlock.c
+b''
+Compiling Bsw\source\NvM\src\Internal\QueueHandling\NvM_JobQueue.c
+b''
+Compiling Bsw\source\NvM\src\Internal\QueueHandling\NvM_Queue.c
+b''
+Compiling Bsw\source\NvM\src\Internal\QueueHandling\NvM_RequestQueue.c
+b''
+Compiling Bsw\source\NvM\src\Internal\Service\NvM_Service.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Asynchronous\NvM_EraseNvBlock.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Asynchronous\NvM_InvalidateNvBlock.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Asynchronous\NvM_ReadBlock.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Asynchronous\NvM_RestoreBlockDefaults.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Asynchronous\NvM_WriteBlock.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Synchronous\NvM_GetDataIndex.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Synchronous\NvM_GetErrorStatus.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Synchronous\NvM_Rb_GetBlockId.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Synchronous\NvM_Rb_GetMigrationResult.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Synchronous\NvM_Rb_GetNvBlockLength.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Synchronous\NvM_Rb_GetWriteCounter.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Synchronous\NvM_Rb_SetWriteAllTrigger.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Synchronous\NvM_SetBlockLockStatus.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Synchronous\NvM_SetBlockProtection.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Synchronous\NvM_SetDataIndex.c
+b''
+Compiling Bsw\source\NvM\src\SingleBlockRequests\Synchronous\NvM_SetRamBlockStatus.c
+b''
+Compiling Bsw\source\NvM\src\CommonRequests\NvM_GetVersionInfo.c
+b''
+Compiling Bsw\source\NvM\src\CommonRequests\NvM_Init.c
+b''
+Compiling Bsw\source\NvM\src\CommonRequests\NvM_Rb_GetActiveService.c
+b''
+Compiling Bsw\source\NvM\src\CommonRequests\NvM_Rb_GetRequestType.c
+b''
+Compiling Bsw\source\NvM\src\CommonRequests\NvM_Rb_GetStatus.c
+b''
+Compiling Bsw\source\NvM\src\MultiBlockRequests\NvM_CancelWriteAll.c
+b''
+Compiling Bsw\source\NvM\src\MultiBlockRequests\NvM_InitAfterReadAll.c
+b''
+Compiling Bsw\source\NvM\src\MultiBlockRequests\NvM_Rb_FirstInitAll.c
+b''
+Compiling Bsw\source\NvM\src\MultiBlockRequests\NvM_ReadAll.c
+b''
+Compiling Bsw\source\NvM\src\MultiBlockRequests\NvM_ValidateAll.c
+b''
+Compiling Bsw\source\NvM\src\MultiBlockRequests\NvM_WriteAll.c
+b''
+Compiling Bsw\source\NvM\src\ScheduledFunctions\NvM_MainFunction.c
+b''
+Compiling Bsw\source\NvM\src\ScheduledFunctions\NvM_MainFunctionArbitrate.c
+b''
+b''
+Compiling Bsw\source\NvM\src\ScheduledFunctions\NvM_MainFunctionJobStarb''
+Compiling Bsw\source\NvM\src\ScheduledFunctions\NvM_MainFunctionResultEval.c
+b''
+Compiling Bsw\source\NvM\src\NvM_Asserts.c
+b''
+Compiling Bsw\source\PduR\src\PduR_BufferPool.c
+b''
+Compiling Bsw\source\PduR\src\PduR_EnableDisableRouting.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Gateway_DDIfTransmit_FiFo.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Gateway_DDIfTxConf_FiFo.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Gateway_DDIfTxConf_NoBuf.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Gateway_IfRxInd.c
+b''
+b''
+Compiling Bsw\source\PduR\src\PduR_Gateway_TpDcmTx.c
+Compiling Bsw\source\PduR\src\PduR_Gateway_TpRx.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Gateway_TpTx.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Gateway_TpTxConf.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Gateway_TTIfTransmit_Buf.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Gateway_TTIfTransmit_FiFo.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Gateway_TTIfTrigTx_Buf.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Gateway_TTIfTrigTx_FiFo.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Gateway_TTIfTxConf_Buf.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Gateway_TTIfTxConf_FiFo.c
+b''
+b''
+Compiling Bsw\source\PduR\src\PduR_Gateway_UpIf.c
+Compiling Bsw\source\PduR\src\PduR_GetBuffer.c
+b''
+Compiling Bsw\source\PduR\src\PduR_GetConfigurationId.c
+b''
+Compiling Bsw\source\PduR\src\PduR_GetVersionInfo.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Globals.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Init.c
+b''
+Compiling Bsw\source\PduR\src\PduR_InvalidId_If.c
+b''
+Compiling Bsw\source\PduR\src\PduR_InvalidId_Tp.c
+b''
+Compiling Bsw\source\PduR\src\PduR_InvalidId_UpTx.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Multicast_UpToLo.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Multicast_UpTx.c
+b''
+Compiling Bsw\source\PduR\src\PduR_NullFunc_TrigTx.c
+b''
+Compiling Bsw\source\PduR\src\PduR_Null_UpIf.c
+b''
+Compiling Bsw\source\PduR\src\PduR_RPG_TpRx.c
+b''
+b''
+Compiling Bsw\source\Rba_DiagLib\srcba_DiagLib_ByteOrderUtils.c
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_BlockMaintenance.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_Cancel.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_Cbk.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_Det.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_EraseImmediateBlock.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_GetJobResult.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_GetStatus.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_GetVersionInfo.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_HlMaintainBlock.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_HlOrderHandling.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_HlReadBlock.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_HlWriteBlock.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_Init.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_InvalidateBlock.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_LlBlockHandling.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_LlDetectSector.c
+b"Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_HlMaintainBlock.c: In function 'Fee_HLMaintainBlock':
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_HlMaintainBlock.c:419:21: warning: implicit declaration of function 'Fls_17_Dmu_MainFunction' [-Wimplicit-function-declaration]
+                     Fls_MainFunction();
+                     ^
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_HlMaintainBlock.c:419:21: warning: nested extern declaration of 'Fls_17_Dmu_MainFunction' [-Wnested-externs]
+"
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_LlErase.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_LlMarker.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_LlSearchBlk.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_LlSectorHandling.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_LlWriteBlock.c
+b''
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_MainFunction.c
+b"Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlBlockHandling.c: In function 'Fee_LLCompBlkInFlash':
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlBlockHandling.c:143:17: warning: implicit declaration of function 'Fls_17_Dmu_MainFunction' [-Wimplicit-function-declaration]
+                 Fls_MainFunction();
+                 ^
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlBlockHandling.c:143:17: warning: nested extern declaration of 'Fls_17_Dmu_MainFunction' [-Wnested-externs]
+"
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_Read.c
+b"Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlDetectSector.c: In function 'Fee_LLDetectActiveSector':
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlDetectSector.c:257:17: warning: implicit declaration of function 'Fls_17_Dmu_MainFunction' [-Wimplicit-function-declaration]
+                 Fls_MainFunction();
+                 ^
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlDetectSector.c:257:17: warning: nested extern declaration of 'Fls_17_Dmu_MainFunction' [-Wnested-externs]
+"
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_SetMode.c
+b"Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlErase.c: In function 'Fee_LLEraseSector':
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlErase.c:200:17: warning: implicit declaration of function 'Fls_17_Dmu_MainFunction' [-Wimplicit-function-declaration]
+                 Fls_MainFunction();
+                 ^
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlErase.c:200:17: warning: nested extern declaration of 'Fls_17_Dmu_MainFunction' [-Wnested-externs]
+"
+b"Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlMarker.c: In function 'Fee_LLWriteMarker':
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlMarker.c:145:17: warning: implicit declaration of function 'Fls_17_Dmu_MainFunction' [-Wimplicit-function-declaration]
+                 Fls_MainFunction();
+                 ^
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlMarker.c:145:17: warning: nested extern declaration of 'Fls_17_Dmu_MainFunction' [-Wnested-externs]
+"
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_Srv.c
+Compiling Bsw\source\Rba_FeeFs1\srcba_FeeFs1_Write.c
+b"Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlSearchBlk.c: In function 'Fee_LLSearchNextBlkHeader':
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlSearchBlk.c:1436:21: warning: implicit declaration of function 'Fls_17_Dmu_MainFunction' [-Wimplicit-function-declaration]
+                     Fls_MainFunction();
+                     ^
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlSearchBlk.c:1436:21: warning: nested extern declaration of 'Fls_17_Dmu_MainFunction' [-Wnested-externs]
+"
+Compiling Bsw\source\Rba_MemLib\srcba_MemLib.c
+b"Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlSectorHandling.c: In function 'Fee_LLSectorReorganization':
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlSectorHandling.c:1012:17: warning: implicit declaration of function 'Fls_17_Dmu_MainFunction' [-Wimplicit-function-declaration]
+                 Fls_MainFunction();
+                 ^
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlSectorHandling.c:1012:17: warning: nested extern declaration of 'Fls_17_Dmu_MainFunction' [-Wnested-externs]
+"
+Compiling Bsw\source\Rba_MemLib\srcba_MemLib_Mem.c
+b"Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlWriteBlock.c: In function 'Fee_LLWriteBlock':
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlWriteBlock.c:615:17: warning: implicit declaration of function 'Fls_17_Dmu_MainFunction' [-Wimplicit-function-declaration]
+                 Fls_MainFunction();
+                 ^
+Bsw\\source\\Rba_FeeFs1\\src\ba_FeeFs1_LlWriteBlock.c:615:17: warning: nested extern declaration of 'Fls_17_Dmu_MainFunction' [-Wnested-externs]
+"
+Compiling Bsw\source\Rba_MemLib\srcba_MemLib_Random.c
+b''
+Compiling Bsw\source\Rba_MemLib\srcba_MemLib_TimerUs.c
+b''
+Compiling Bsw\source\CanIf\CanIf_cfg.c
+b''
+b''
+Compiling Bsw\source\CanIf\CanIf_PBcfg.c
+b''
+Compiling Bsw\source\CanSM\CanSM_PBcfg.c
+Compiling Bsw\source\CanTp_PreCompile\CanTp_Cfg.c
+b''
+Compiling Bsw\source\CanTrcv\CanTrcv_Cfg.c
+b''
+Compiling Bsw\source\CanTrcv\CanTrcv_PBcfg.c
+b''
+Compiling Bsw\source\Crc\Crc.c
+b''
+Compiling Bsw\source\Crc\Crc_Cfg.c
+b''
+Compiling Bsw\source\Dcm\Dcm_Lcfg_DslDsd.c
+b''
+Compiling Bsw\source\Dcm\Dcm_Lcfg_DspUds.c
+b''
+Compiling Bsw\source\Fee\Fee_Cfg.c
+b''
+Compiling Bsw\source\NvM\NvM_Cfg.c
+b''
+Compiling Bsw\source\PduR\PduR_Cfg.c
+b''
+Compiling Bsw\source\PduR\PduR_LoTp.c
+b''
+Compiling Bsw\source\PduR\PduR_PBcfg.c
+b''
+Compiling Bsw\source\PduR\PduR_UpTp.c
+b''
+Compiling Infra\blsm\src\BLSM_CallOuts.c
+b''
+b''
+b''
+Compiling Infra\blsm\src\BLSM_Main.c
+Compiling Infra\blsm\src\BLSM_StayInBoot.c
+b''
+Compiling Infra\integration\bswba_BswSrv\srcba_BswSrv_MemCompare.c
+Compiling Infra\integration\bswba_BswSrv\srcba_BswSrv_MemCopy.c
+b''
+Compiling Infra\integration\bswba_BswSrv\srcba_BswSrv_MemSet.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_CheckEncryptionCompressionMethod.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_ConfirmationRespPend.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmCancelPagedBufferProcessing.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmCheckCDTCRecord.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmCheckControlMaskAndState.c
+b"Infra\\blsm\\src\\BLSM_CallOuts.c: In function 'Fbl_BLSM_InitOne':
+Infra\\blsm\\src\\BLSM_CallOuts.c:91:2: warning: implicit declaration of function 'SBC_Fbl_Init' [-Wimplicit-function-declaration]
+  SBC_Fbl_Init();
+  ^
+Infra\\blsm\\src\\BLSM_CallOuts.c:91:2: warning: nested extern declaration of 'SBC_Fbl_Init' [-Wnested-externs]
+"
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmCheckRdbiResponseLength.c
+b"Infra\\blsm\\src\\BLSM_Main.c: In function 'main':
+Infra\\blsm\\src\\BLSM_Main.c:79:1: warning: control reaches end of non-void function [-Wreturn-type]
+ }
+ ^
+"
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmCheckRoutineControlOptionRecord.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmCheckSeed.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmCheckWDBIReqLen.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmClearRoeEventInformation.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmCommControlConditionCheck.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmComModeError.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmConfirmation.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmConfirmationRDPI.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmConfirmation_DcmNegResp.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmConfirmation_GeneralReject.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmControlDtcSettingEnableStatus.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmCopyRxData.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmEcuResetPreparation.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmGetNRCForMinLengthCheck.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmGetP2Timings.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmGetPermissionForMemoryAccess_u8.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmGetPermTxWarmResp.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmGetRemainingResponseLength.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmGetROEDidInfo.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmGetRoeDTCInfo.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmGetRxPermission.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmGetSesChgPermission.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmGetStoreType.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmGetUpdatedDelayForPowerOn.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmGetUpdatedDelayTime.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmIndicationFuncTpr.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmIsComModeDefault.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmMemSizeCheckForTransferData.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmModifyResponse.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmNotification.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmReadDataNRC.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmReadDddiFromNvM.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmRespWarmInit.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmSecaInvalidKey.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmSecaValidKey.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmSecurityLevelLocked.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmSesCtrlChangeIndication.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmSetUpRoeEvent.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmStartOfReception.c
+b''
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmStartProtocol.c
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmStopProtocol.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmStoreRespForJump.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmStoreROEcycleCounter.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmStoreRoeDidInfo.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmStoreRoeDTCInfo.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmSwitchCommunicationControl.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmTransferDataCheckPermission.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmUpdateRxTable.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DcmWriteOrClearDddiInNvM.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_Dcm_CheckUsedCore.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_Dcm_ProcessRequestUpload.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_Dcm_ReadMemory.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_Dcm_SetProgConditions.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DDDI_Read_Memory_Condition.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_DisableDTCSetting.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_EnableDTCSetting.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_Init.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_ManufacturerNotification.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_OBD_Mode04.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_P3TimeoutIndication.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_Switch_DcmBootLoaderReset.c
+b''
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_Switch_DcmDriveToDriveReset.c
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_Switch_DcmEcuReset.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_Switch_DcmExecuteDscReset.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_Switch_DcmExecuteReset.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_Switch_DcmResponseOnEvent.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_Switch_DcmSysSupplierReset.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_UserCommCtrlReEnableModeRuleService.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_UserDIDModeRuleService.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_UserDTCSettingEnableModeRuleService.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_UserMemoryRangeModeRuleService.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_UserRIDModeRuleService.c
+b''
+Compiling Infra\integration\bsw\dcm_appl\DcmAppl_UserSubServiceModeRuleService.c
+b''
+Compiling Infra\integration\bsw\src\CanIf_ControllerModeIndication_Integration.c
+b''
+Compiling Infra\integration\bsw\src\CanIf_RxIndication_Integration.c
+b''
+Compiling Infra\integration\bsw\src\CanIf_SetControllerMode_Integration.c
+b''
+Compiling Infra\integration\bsw\src\CanIf_Write_Integration.c
+b''
+Compiling Infra\integration\bsw\src\CanTp_CallOut.c
+b''
+Compiling Infra\integration\bsw\srcba_FeeFs1_SyncRead.c
+b''
+Compiling Infra\stubs\src\Det.c
+b''
+Compiling Infra\stubs\src\Stubs.c
+b''
+Compiling Infra\utils\src\BitArray.c
+b''
+Compiling Infra\Sbl_integration\D_PJ_SAIC_SBL.c
+b''
+Compiling Ecu\DIDs\src\SAIC_Special_Boot_DID_Read.c
+b''
+Compiling Ecu\DIDs\src\SAIC_Special_Boot_DID_Write.c
+b''
+b''
+b"Infra\\integration\\bsw\\src\ba_FeeFs1_SyncRead.c: In function 'Fee_Fls_SyncRead':
+Infra\\integration\\bsw\\src\ba_FeeFs1_SyncRead.c:55:40: warning: passing argument 2 of 'rba_BswSrv_MemCopy8' makes pointer from integer without a cast
+   rba_BswSrv_MemCopy8(TargetAddressPtr,(Fls_AddressType)(FLS_BASE_ADDRESS + SourceAddress),Length);
+                                        ^
+In file included from output\\inc/rba_BswSrv.h:1:0,
+                 from Infra\\integration\\bsw\\src\ba_FeeFs1_SyncRead.c:32:
+output\\inc/..\\..\\Infra\\integration\\bsw\ba_BswSrv\\api\ba_BswSrv.h:257:19: note: expected 'const uint8 *' but argument is of type 'unsigned int'
+ LOCAL_INLINE void rba_BswSrv_MemCopy8(uint8* xDest_pu8, const uint8* xSrc_pcu8, uint32 numBytes_u32)
+                   ^
+"
+Compiling Ecu\EcuM\src\EcuMgt.c
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_asym_decrypt.c
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_asym_encrypt.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_cert.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_chksum.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_cr.c
+b"Ecu\\DIDs\\src\\SAIC_Special_Boot_DID_Read.c: In function 'ReadFunc_DspData_DidF0F4_Data':
+Ecu\\DIDs\\src\\SAIC_Special_Boot_DID_Read.c:316:1: warning: control reaches end of non-void function [-Wreturn-type]
+ }
+ ^
+"
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_crypt.c
+b''
+b''
+b"Ecu\\DIDs\\src\\SAIC_Special_Boot_DID_Write.c: In function 'WriteFunc_DspData_DidF184_Data':
+Ecu\\DIDs\\src\\SAIC_Special_Boot_DID_Write.c:75:5: warning: implicit declaration of function 'DataM_MDInfos_ReadPrgAttemptCounter' [-Wimplicit-function-declaration]
+     DataM_MDInfos_ReadPrgAttemptCounter(&buffer[0]);
+     ^
+Ecu\\DIDs\\src\\SAIC_Special_Boot_DID_Write.c:75:5: warning: nested extern declaration of 'DataM_MDInfos_ReadPrgAttemptCounter' [-Wnested-externs]
+Ecu\\DIDs\\src\\SAIC_Special_Boot_DID_Write.c:78:5: warning: implicit declaration of function 'SWDL_CheckPrgCounter' [-Wimplicit-function-declaration]
+     if(E_OK == SWDL_CheckPrgCounter(&PrgCounter_Cur))
+     ^
+Ecu\\DIDs\\src\\SAIC_Special_Boot_DID_Write.c:78:5: warning: nested extern declaration of 'SWDL_CheckPrgCounter' [-Wnested-externs]
+Ecu\\DIDs\\src\\SAIC_Special_Boot_DID_Write.c:90:13: warning: implicit declaration of function 'DataM_MdInfos_WritePrgAttemptCounter' [-Wimplicit-function-declaration]
+             (void)DataM_MdInfos_WritePrgAttemptCounter(&buffer[0]);
+             ^
+Ecu\\DIDs\\src\\SAIC_Special_Boot_DID_Write.c:90:13: warning: nested extern declaration of 'DataM_MdInfos_WritePrgAttemptCounter' [-Wnested-externs]
+"
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_data.c
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_dh.c
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_diagnostics.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_hash.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_job.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_keys.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_key_exchange.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_lifecycle.c
+b''
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_mac.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_mac_bulk.c
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_mac_bulk_safe_ext.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_manual_tabs_verification.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_misc.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_protections.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_rng.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_secacc.c
+b''
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_secflash.c
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_seclog.c
+b''
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_secure_host_debug_with_cr.c
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_session.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_shecompat.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_sign_generate.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_sign_verify.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_sss.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_trusted_boot.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_csai_trusted_sw_part_verification.c
+b''
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_host_storage.c
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_she_crypt.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_she_helpers.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_she_keys.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_she_mac.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_she_rnd.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\CSAI\src\ecy_hsm_she_session.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\Host_Applet\src\ecy_hsm_applet_cfg.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\Host_Applet\src\ecy_hsm_applet_manager.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\Host_Proxy\src\ecy_hsm_basicsrvs.c
+b''
+b''
+Compiling Ecu\Hsm\ecy_hsm\Host_Proxy\src\ecy_hsm_flash_sync.c
+Compiling Ecu\Hsm\ecy_hsm\Host_Proxy\src\ecy_hsm_host_proxy.c
+b''
+Compiling Ecu\Hsm\ecy_hsm\Host_Proxy\src\ecy_hsm_service_secure_boot_startup.c
+b''
+Compiling Ecu\Hsm\ecy_hsm_TC3Hx_HT_SE\src\ecy_hsm_host.c
+b''
+b''
+b''
+Compiling Ecu\Hsm\ecy_hsm_TC3Hx_HT_SE\src\ecy_hsm_host_mcal.c
+Compiling Ecu\Os\src\Os.c
+Compiling Ecu\Os\src\Os_Port.c
+b''
+Compiling Ecu\Os\src\Os_Sch.c
+b''
+Compiling Ecu\Os\src\Os_SchTbl.c
+b''
+b''
+Compiling Ecu\Os\src\Os_Tasks.c
+Compiling Ecu\Os\src\Os_TimeServices.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Can_17_McmCan_PBcfg.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Dio_Lcfg.c
+b''
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Dma_PBcfg.c
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\FlsLoader_Cfg.c
+b"Ecu\\Os\\src\\Os.c: In function 'Os_MainFunction':
+Ecu\\Os\\src\\Os.c:83:6: warning: function might be candidate for attribute 'noreturn' [-Wsuggest-attribute=noreturn]
+ void Os_MainFunction(void)      /* PRQA S 1503 */
+      ^
+"
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Fls_17_Dmu_PBcfg.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Mcu_17_TimerIp_Cfg.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Mcu_PBcfg.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Port_PBcfg.c
+b"Ecu\\Os\\src\\Os_Tasks.c: In function 'OsTask_1ms':
+Ecu\\Os\\src\\Os_Tasks.c:97:5: warning: implicit declaration of function 'Fls_17_Dmu_MainFunction' [-Wimplicit-function-declaration]
+     Fls_MainFunction(); 
+     ^
+Ecu\\Os\\src\\Os_Tasks.c:97:5: warning: nested extern declaration of 'Fls_17_Dmu_MainFunction' [-Wnested-externs]
+"
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Pwm_17_GtmCcu6_PBcfg.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Spi_PBcfg.c
+b''
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Integration\SchM\src\Mcal_SafetyError.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Integration\SchM\src\SchM_Can_17_McmCan.c
+Compiling Ecu\Platform\tc38x\MCAL_Integration\SchM\src\SchM_McalLib.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Integration\SchM\src\SchM_Mcu.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Integration\SchM\src\SchM_Pwm_17_GtmCcu6.c
+b'Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:2486:5: warning: "/*" within comment [-Wcomment]
+     /* MISRA2012_RULE_10_3_JUSTIFICATION: The port IOCR registers has the
+ ^
+'
+Compiling Ecu\Platform\tc38x\MCAL_Integration\SchM\src\SchM_Spi.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Integration\Ssw\src\Ifx_Cfg_Ssw.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Integration\Ssw\src\Ifx_Cfg_SswBmhd.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Integration\Ssw\src\IFX_Os.c
+b''
+b''
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Integration\Ssw\src\Ifx_Ssw_Infra.c
+Compiling Ecu\Platform\tc38x\MCAL_Integration\Ssw\src\Ifx_Ssw_Tc0.c
+Compiling Ecu\Platform\tc38x\MCAL_Integration\MemMap\FlsLdr_ExclArea.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Can\src\Can_17_McmCan.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Dio\src\Dio.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Dma\src\Dma.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Flashloader\src\FlsLoader.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Flashloader\src\FlsLoader_Platform.c
+b''
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Fls\src\Fls_17_Dmu.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Fls\src\Fls_17_Dmu_ac.c
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Irq\src\Can_17_McmCan_Irq.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Irq\src\Irq.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Irq\src\Traps.c
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Modules\McalLib\src\McalLib.c
+b''
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Mcu\src\Mcu.c
+b''
+b"Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:123:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR0_ISR, 0, IRQ_CAN0_SR0_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:160:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR1_ISR, 0, IRQ_CAN0_SR1_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:234:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR3_ISR, 0, IRQ_CAN0_SR3_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:272:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR4_ISR, 0, IRQ_CAN0_SR4_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:309:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR5_ISR, 0, IRQ_CAN0_SR5_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:348:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR6_ISR, 0, IRQ_CAN0_SR6_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:388:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR7_ISR, 0, IRQ_CAN0_SR7_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:427:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR8_ISR, 0, IRQ_CAN0_SR8_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:464:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR9_ISR, 0, IRQ_CAN0_SR9_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:502:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR10_ISR, 0, IRQ_CAN0_SR10_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:541:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR11_ISR, 0, IRQ_CAN0_SR11_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:579:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR12_ISR, 0, IRQ_CAN0_SR12_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:616:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR13_ISR, 0, IRQ_CAN0_SR13_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:693:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR15_ISR, 0, IRQ_CAN0_SR15_PRIO)
+ ^
+"
+b"Ecu\\Platform\\tc38x\\MCAL_Modules\\Fls\\src\\Fls_17_Dmu.c: In function 'Fls_lMainRead':
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Fls\\src\\Fls_17_Dmu.c:5682:15: warning: cast from function call of type 'uint32' to non-matching type 'uint64 *' [-Wbad-function-cast]
+   SourcePtr = (uint64*)Fls_lGetPageAddress(StatePtr->FlsReadAddress);
+               ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Fls\\src\\Fls_17_Dmu.c: In function 'Fls_lMainCompare':
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Fls\\src\\Fls_17_Dmu.c:5913:15: warning: cast from function call of type 'uint32' to non-matching type 'uint64 *' [-Wbad-function-cast]
+   SourcePtr = (uint64*)Fls_lGetPageAddress(StatePtr->FlsReadAddress);
+               ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Fls\\src\\Fls_17_Dmu.c: In function 'Fls_lMainBlankCheck':
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Fls\\src\\Fls_17_Dmu.c:6201:15: warning: cast from function call of type 'uint32' to non-matching type 'uint64 *' [-Wbad-function-cast]
+   SourcePtr = (uint64*)Fls_lGetPageAddress(StatePtr->FlsReadAddress);
+               ^
+"
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Mcu\src\Mcu_17_TimerIp.c
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Port\src\Port.c
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Pwm\src\Pwm_17_GtmCcu6.c
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Spi\src\Spi.c
+b''
+b''
+Compiling Ecu\Platform\tc38x\MCAL_Modules\wdg\src\Wdg_17_Scu.c
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Dma\SchM_Dma.c
+b''
+Compiling Ecu\Routines\src\SAIC_Clear_NoInit.c
+b''
+b''
+Compiling Ecu\Routines\src\SAIC_Special_Boot_Routines.c
+Compiling Ecu\SecM\src\SAIC_SecM_Common.c
+b''
+Compiling Ecu\SecM\src\SAIC_SecM_HsmApis.c
+b''
+Compiling Ecu\SecM\src\SAIC_SecM_SeedKey.c
+b''
+b''
+Compiling Ecu\SecM\src\SAIC_SecM_SWDL.c
+b''
+Compiling Ecu\WdgM\src\FBL_WdgM.c
+Compiling Ecu\WdgM\src\FBL_WdgM_Port.c
+b''
+Compiling Ecu\DataM_MetadataInfos\DataM_MetaDataInfos.c
+b''
+Compiling Ecu\DataM_MetadataInfos\DataM_MetaDataInfos_Callback.c
+b"Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c: In function 'HSM_SecureUpdate_SetKeySM2':
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c:385:13: warning: initialization discards 'const' qualifier from pointer target type
+             .pubKey = key,
+             ^
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c: In function 'HSM_SecureUpdate_SetKeyECC':
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c:453:13: warning: initialization discards 'const' qualifier from pointer target type
+             .pubKey = key,
+             ^
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c: At top level:
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c:69:13: warning: 'GetResource' defined but not used [-Wunused-function]
+ static void GetResource(void)
+             ^
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c:81:13: warning: 'ReleaseResource' defined but not used [-Wunused-function]
+ static void ReleaseResource(void)
+             ^
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c:93:13: warning: 'GetCounterValue' defined but not used [-Wunused-function]
+ static void GetCounterValue(uint32* pStartingValue) /* Get ms count */
+             ^
+Ecu\\SecM\\src\\SAIC_SecM_HsmApis.c:108:13: warning: 'GetElapsedCounterValue' defined but not used [-Wunused-function]
+ static void GetElapsedCounterValue(uint32 value, uint32* pElapsedValue) /* Get ms different */
+             ^
+"
+Compiling Ecu\DataM_MetadataInfos\DataM_MetaDataInfos_Read.c
+b"Ecu\\Routines\\src\\SAIC_Special_Boot_Routines.c: In function 'Routine_0x0209_UpdatePsi':
+Ecu\\Routines\\src\\SAIC_Special_Boot_Routines.c:234:9: warning: multi-line comment [-Wcomment]
+         // ( (IntegrityStatus == INTEGRITY_APP_CAL_VALID) ? ((void)Fbl_SecM_SWDL_WriteSwIntegrityStatus(Get_InactiveBank,INTEGRITY_APP_CAL_VALID)) : \\
+         ^
+Ecu\\Routines\\src\\SAIC_Special_Boot_Routines.c:244:25: warning: comparison between 'eSwIntegrityStatusTypes' and 'enum <anonymous>' [-Wenum-compare]
+     if (IntegrityStatus == VALIDFLAG_APP_CAL_VALID && (rawPsiBE == PSI_RAW_VAL_INVALID))
+                         ^
+Ecu\\Routines\\src\\SAIC_Special_Boot_Routines.c: In function 'Routine_0x0202_CheckRoutine':
+Ecu\\Routines\\src\\SAIC_Special_Boot_Routines.c:297:13: warning: implicit declaration of function 'SAIC_SecM_FlsDrvIntegrity_Verification' [-Wimplicit-function-declaration]
+             IntegrityStatus = SAIC_SecM_FlsDrvIntegrity_Verification(dataIn1);
+             ^
+Ecu\\Routines\\src\\SAIC_Special_Boot_Routines.c:297:13: warning: nested extern declaration of 'SAIC_SecM_FlsDrvIntegrity_Verification' [-Wnested-externs]
+"
+Compiling Ecu\DataM_MetadataInfos\DataM_MetaDataInfos_Write.c
+b"Ecu\\SecM\\src\\SAIC_SecM_SeedKey.c: In function 'FAW_KeyAlgorithm_Generic_Algorithm':
+Ecu\\SecM\\src\\SAIC_SecM_SeedKey.c:342:5: warning: statement with no effect [-Wunused-value]
+     for( data_cnt; data_cnt < 16; data_cnt++)
+     ^
+Ecu\\SecM\\src\\SAIC_SecM_SeedKey.c: In function 'PrvIsKeyMatched':
+Ecu\\SecM\\src\\SAIC_SecM_SeedKey.c:511:83: warning: passing argument 2 of 'FAW_KeyAlgorithm_Generic_Algorithm' discards 'const' qualifier from pointer target type
+     unsigned int generatedKey = FAW_KeyAlgorithm_Generic_Algorithm(GeneratedSeed, longKey); 
+                                                                                   ^
+Ecu\\SecM\\src\\SAIC_SecM_SeedKey.c:337:8: note: expected 'unsigned char *' but argument is of type 'const uint8 *'
+ uint32 FAW_KeyAlgorithm_Generic_Algorithm(unsigned char* seed, unsigned char*longKey)  /* PRQA S 3673, 1503 */
+        ^
+"
+Compiling Ecu\SWDL\SWDL_GetProgConditions.c
+b''
+b''
+Compiling Ecu\SWDL\SWDL_ProcessRequestDownload.c
+Compiling Ecu\SWDL\SWDL_WriteMemory.c
+b"In file included from output\\inc/SAIC_SecM_Startup.h:1:0,
+                 from Ecu\\SecM\\src\\SAIC_SecM_SWDL.c:28:
+Ecu\\SecM\\src\\SAIC_SecM_SWDL.c: In function 'Fbl_SecM_ValidateSignerHeader':
+output\\inc/..\\..\\Ecu\\SecM\\inc\\SAIC_SecM_Startup.h:35:104: warning: assignment makes integer from pointer without a cast
+ #define Fbl_Set_HsmRegParam(id,addr,len)    (HsmRegParaDynamic.ModuleID=id, HsmRegParaDynamic.StartAddr=addr, HsmRegParaDynamic.Length=len)
+                                                                                                        ^
+Ecu\\SecM\\src\\SAIC_SecM_SWDL.c:505:9: note: in expansion of macro 'Fbl_Set_HsmRegParam'
+         Fbl_Set_HsmRegParam(HSM_BANKA_SIGN_MODULE_ID, &signedHeaderAddr[274], 100);
+         ^
+output\\inc/..\\..\\Ecu\\SecM\\inc\\SAIC_SecM_Startup.h:35:104: warning: assignment makes integer from pointer without a cast
+ #define Fbl_Set_HsmRegParam(id,addr,len)    (HsmRegParaDynamic.ModuleID=id, HsmRegParaDynamic.StartAddr=addr, HsmRegParaDynamic.Length=len)
+                                                                                                        ^
+Ecu\\SecM\\src\\SAIC_SecM_SWDL.c:517:13: note: in expansion of macro 'Fbl_Set_HsmRegParam'
+             Fbl_Set_HsmRegParam(HSM_BANKA_SIGN_MODULE_ID, &signature_alignbuf[0], 210);
+             ^
+Ecu\\SecM\\src\\SAIC_SecM_SWDL.c: In function 'Fbl_SecM_SignHeader_Verification':
+Ecu\\SecM\\src\\SAIC_SecM_SWDL.c:583:1: warning: control reaches end of non-void function [-Wreturn-type]
+ }
+ ^
+Ecu\\SecM\\src\\SAIC_SecM_SWDL.c: In function 'Fbl_SecM_ValidateSignerHeader':
+Ecu\\SecM\\src\\SAIC_SecM_SWDL.c:510:11: warning: 'RetValue' is used uninitialized in this function [-Wuninitialized]
+         if(E_OK == RetValue)
+           ^
+"
+b''
+b''
+b''
+b''
+b''
+b''
+b''
+scons: done building targets.

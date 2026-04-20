@@ -1,0 +1,22 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Bootloader\sbcm\src\BSW_SBC_Lib.c
+Compiling Bootloader\sleepm\src\Sleep_Main.c
+b''
+b"Bootloader\\sleepm\\src\\Sleep_Main.c: In function 'Sleep_defaultsession_MonitorMainFunction':
+Bootloader\\sleepm\\src\\Sleep_Main.c:208:17: warning: implicit declaration of function 'CAN_TrcvSleepReq' [-Wimplicit-function-declaration]
+                 CAN_TrcvSleepReq();
+                 ^
+Bootloader\\sleepm\\src\\Sleep_Main.c:208:17: warning: nested extern declaration of 'CAN_TrcvSleepReq' [-Wnested-externs]
+"
+Linking output\D_HDU260_PBL.elf...
+b"d:/hightec/toolchains/tricore/v4.9.4.1/bin/../lib/gcc/tricore/4.9.4/../../../../tricore/bin/ld.exe:Ecu\\Platform\\link\\SAIC_HIGHTEC_PBL.ld:343: warning: memory region `dsram0_Noinit_Area' not declared
+output\\objs\\Bsw\\source\\CanTrcv\\CanTrcv.o: In function `CanTrcv_SetOpMode_TJA1145':
+E:\\01_SVNM\\02_PATAC\\01_APU\\03_WorkSpace_Boot\\01_Trunk\\02_APU_HW_B_SW_C_BOOT/Bsw\\source\\CanTrcv\\src/CanTrcv.c:1002: error: undefined reference to `CanIf_TrcvModeIndication'
+collect2.exe: error: ld returned 1 exit status
+"
+===================
+None
+===================
+scons: *** [output\D_HDU260_PBL.elf] Error 1
+scons: building terminated because of errors.

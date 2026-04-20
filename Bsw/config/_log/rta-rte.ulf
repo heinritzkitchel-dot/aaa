@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<ULF-PROCESSING-LOG>
+<ADMIN-DATA>
+<LANGUAGE>EN</LANGUAGE>
+<USED-LANGUAGES>
+<L-10 L="EN">English</L-10>
+<L-10 L="DE">German</L-10>
+</USED-LANGUAGES>
+</ADMIN-DATA>
+<LOG-ENTRY TI="E001224" S="96d9e15dbd3a1e96673812563089a965" T="2023-01-11T17:50:23.345+0800">
+<SHORT-NAME>RTA-RTE_1</SHORT-NAME>
+<DESC>
+<L-2 L="EN">Target ARObject: &lt;PduIdType&gt; Element 'PduIdType' has a duplicate name within context '/AUTOSAR_Comtype/ImplementationDataTypes' but is not defined by AUTOSAR as splittable. Splittable elements and packages with the same name are merged but all sub-elements within the namespace formed by the splittable element that are not themselves splittable must have unique names. (This error can also occur if an XML file is specified multiple times on the command line). - Line: 31. [Infos] &lt;PduIdType&gt; : &lt;/AUTOSAR_Comtype/ImplementationDataTypes/PduIdType&gt;</L-2>
+</DESC>
+<CATEGORY>ERROR</CATEGORY>
+<SDG GID="ULF">
+<SD GID="ULF-INCIDENT-URL">ecu_config/bsw/gen/ComStack_Types.arxml</SD>
+<SD GID="ULF-SIGNATURE-ALG">DEFAULT</SD>
+<SD GID="ULF-TOOL-NAME">RTA-RTE</SD>
+</SDG>
+<SDG GID="B.WORX_LOGGING">
+<SD GID="editorInputUri">platform:/resource/SAIC_FBL/ecu_config/bsw/gen/ComStack_Types.arxml#/AUTOSAR_Comtype/ImplementationDataTypes/PduIdType?type=ImplementationDataType</SD>
+<SD GID="editorID">com.bosch.autosartool.generic.editor</SD>
+<SD GID="project_name">SAIC_FBL</SD>
+</SDG>
+<SDG GID="BlueWorX Validation">
+<SD GID="PROJECT">SAIC_FBL</SD>
+<SD GID="KEY_FOR_FILTER">VALUE</SD>
+<SD GID="Resource">/SAIC_FBL/ecu_config/bsw/gen/ComStack_Types.arxml</SD>
+<SD GID="DOMAIN_VALIDATION">DOMAIN_VALIDATION_TRUE</SD>
+<SD GID="QUALIFIEDNAME">/AUTOSAR_Comtype/ImplementationDataTypes/PduIdType</SD>
+<SD GID="valuri_/AUTOSAR_Comtype/ImplementationDataTypes/PduIdType">platform:/resource/SAIC_FBL/ecu_config/bsw/gen/ComStack_Types.arxml#/AUTOSAR_Comtype/ImplementationDataTypes/PduIdType?type=ImplementationDataType</SD>
+<SD GID="URI">platform:/resource/SAIC_FBL/ecu_config/bsw/gen/ComStack_Types.arxml#/AUTOSAR_Comtype/ImplementationDataTypes/PduIdType?type=ImplementationDataType</SD>
+</SDG>
+</LOG-ENTRY>
+</ULF-PROCESSING-LOG>

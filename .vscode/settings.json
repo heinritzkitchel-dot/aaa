@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "canif_cbk.h": "c",
+        "fbl_wdgm.h": "c",
+        "bsw_trcv1145.h": "c",
+        "cantrcv.h": "c",
+        "can_generaltypes.h": "c",
+        "bsw_sbc_lib.h": "c",
+        "sleep.h": "c"
+    }
+}

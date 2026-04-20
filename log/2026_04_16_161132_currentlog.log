@@ -1,0 +1,209 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Bootloader\bootm\src\FBL_BootM.c
+Compiling Bootloader\sleepm\src\BSW_Trcv1145.c
+Compiling Bsw\source\CanIf\src\CanIf_Baudrate.c
+Compiling Bsw\source\CanIf\src\CanIf_Controller.c
+Compiling Bsw\source\CanIf\src\CanIf_GetTxConfirmationState.c
+Compiling Bsw\source\CanIf\src\CanIf_GetVersionInfo.c
+Compiling Bsw\source\CanIf\src\CanIf_Init.c
+Compiling Bsw\source\CanIf\src\CanIf_PduMode.c
+b"Bootloader\\sleepm\\src\\BSW_Trcv1145.c: In function 'ComC_Tja1145_SpiSyncTransmit':
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:116:23: warning: passing argument 2 of 'Spi_SetupEB' from incompatible pointer type
+  Spi_SetupEB(Channel, (const uint16* const)&(ComC_Tja1145_SpiCmdBuf), (const uint16* const)&(ComC_Tja1145_SpiReadBuf), 1U);
+                       ^
+In file included from output\\inc/Spi.h:1:0,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:29,
+                 from output\\inc/CanTrcv_Cfg.h:1,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\api\\CanTrcv.h:14,
+                 from output\\inc/CanTrcv.h:1,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:41:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\inc\\Spi.h:813:23: note: expected 'const Spi_DataBufferType * const' but argument is of type 'const short unsigned int *'
+ extern Std_ReturnType Spi_SetupEB
+                       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:116:71: warning: passing argument 3 of 'Spi_SetupEB' from incompatible pointer type
+  Spi_SetupEB(Channel, (const uint16* const)&(ComC_Tja1145_SpiCmdBuf), (const uint16* const)&(ComC_Tja1145_SpiReadBuf), 1U);
+                                                                       ^
+In file included from output\\inc/Spi.h:1:0,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\CanTrcv_Cfg.h:29,
+                 from output\\inc/CanTrcv_Cfg.h:1,
+                 from output\\inc/..\\..\\Bsw\\source\\CanTrcv\\api\\CanTrcv.h:14,
+                 from output\\inc/CanTrcv.h:1,
+                 from Bootloader\\sleepm\\src\\BSW_Trcv1145.c:41:
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\inc\\Spi.h:813:23: note: expected 'const Spi_DataBufferType * const' but argument is of type 'const short unsigned int *'
+ extern Std_ReturnType Spi_SetupEB
+                       ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c: In function 'CAN_TrcvSleepReq':
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:265:4: warning: implicit declaration of function 'SBC_GoTONormal' [-Wimplicit-function-declaration]
+    SBC_GoTONormal();
+    ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:265:4: warning: nested extern declaration of 'SBC_GoTONormal' [-Wnested-externs]
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:268:4: warning: implicit declaration of function 'SBC_DisableWD' [-Wimplicit-function-declaration]
+    SBC_DisableWD();
+    ^
+Bootloader\\sleepm\\src\\BSW_Trcv1145.c:268:4: warning: nested extern declaration of 'SBC_DisableWD' [-Wnested-externs]
+"
+Compiling Bsw\source\CanIf\src\CanIf_Prv.c
+b"Bootloader\\bootm\\src\\FBL_BootM.c: In function 'Fbl_BootM_IsAppValid':
+Bootloader\\bootm\\src\\FBL_BootM.c:291:67: warning: passing argument 2 of 'Fbl_SecM_SWDL_ReadSwIntegrityStatus' from incompatible pointer type
+         (void) Fbl_SecM_SWDL_ReadSwIntegrityStatus(Get_ActiveBank,&SwIntegrityStatus);
+                                                                   ^
+In file included from output\\inc/SAIC_SecM_SWDL.h:1:0,
+                 from output\\inc/..\\..\\Ecu\\DataM_MetadataInfos\\DataM_MetaDataInfos.h:27,
+                 from output\\inc/DataM_MetaDataInfos.h:1,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM_FlashArea.h:30,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM_Config.h:27,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM_ImageUpdatePriv.h:27,
+                 from output\\inc/..\\..\\Bootloader\\imagem\\include\\ImageM.h:27,
+                 from output\\inc/ImageM.h:1,
+                 from Bootloader\\bootm\\src\\FBL_BootM.c:28:
+output\\inc/..\\..\\Ecu\\SecM\\inc\\SAIC_SecM_SWDL.h:208:23: note: expected 'enum eSwIntegrityStatusTypes *' but argument is of type 'enum eSwValidFlagStatusTypes *'
+ extern Std_ReturnType Fbl_SecM_SWDL_ReadSwIntegrityStatus(tSwapBankTypes bank,eSwIntegrityStatusTypes *Status);
+                       ^
+Bootloader\\bootm\\src\\FBL_BootM.c: In function 'Fbl_BootM_CheckForApplication':
+Bootloader\\bootm\\src\\FBL_BootM.c:361:17: warning: implicit declaration of function 'Can_17_McmCan_DeInit' [-Wimplicit-function-declaration]
+                 Can_17_McmCan_DeInit();
+                 ^
+Bootloader\\bootm\\src\\FBL_BootM.c:361:17: warning: nested extern declaration of 'Can_17_McmCan_DeInit' [-Wnested-externs]
+"
+Compiling Bsw\source\CanIf\src\CanIf_Prv_Buffer.c
+b''
+b''
+b''
+b''
+b''
+b''
+Compiling Bsw\source\CanIf\src\CanIf_Rb_Apis.c
+Compiling Bsw\source\CanIf\src\CanIf_ReadNotifStatus.c
+Compiling Bsw\source\CanIf\src\CanIf_ReadRxPduData.c
+Compiling Bsw\source\CanIf\src\CanIf_RxIndication.c
+Compiling Bsw\source\CanIf\src\CanIf_SetDynamicTxId.c
+Compiling Bsw\source\CanIf\src\CanIf_Shared.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_Transceiver.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_Transmit.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_TriggerTransmit.c
+b''
+b''
+Compiling Bsw\source\CanIf\src\CanIf_TxConfirmation.c
+Compiling Bsw\source\CanIf\src\CanIf_Wakeup.c
+b''
+Compiling Bsw\source\CanIf\src\CanIf_XCore.c
+b''
+b''
+Compiling Bsw\source\CanSM\src\CanSM_CheckTransceiverWakeFlagIndication.c
+Compiling Bsw\source\CanSM\src\CanSM_ClearTrcvWufFlagIndication.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_ConfirmPnAvailability.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_ControllerBusoff.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_ControllerModeIndication.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_GetCurrentComMode.c
+b''
+b''
+Compiling Bsw\source\CanSM\src\CanSM_GetVersionInfo.c
+Compiling Bsw\source\CanSM\src\CanSM_Init.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_InternalStateTransition.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_Main.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_NetworkModes.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_RequestComMode.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_SetBaudrate.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_SetEcuPassive.c
+b''
+b''
+Compiling Bsw\source\CanSM\src\CanSM_StartWakeupSource.c
+Compiling Bsw\source\CanSM\src\CanSM_StopWakeupSource.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_TransceiverModeIndication.c
+b''
+Compiling Bsw\source\CanSM\src\CanSM_TxTimeoutException.c
+b''
+b''
+Compiling Bsw\source\CanTp\src\CanTp.c
+Compiling Bsw\source\CanTp\src\CanTp_Prv.c
+b''
+Compiling Bsw\source\CanTrcv\src\CanTrcv.c
+b''
+b''
+b''
+b''
+b''
+b''
+b''
+b"Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_SetOpMode_Dio':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:753:9: warning: implicit declaration of function 'CanIf_TrcvModeIndication' [-Wimplicit-function-declaration]
+         CanIf_TrcvModeIndication(Transceiver, OpMode);
+         ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:753:9: warning: nested extern declaration of 'CanIf_TrcvModeIndication' [-Wnested-externs]
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_SetOpMode_TJA1145':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:997:13: warning: implicit declaration of function 'CanIf_ConfirmPnAvailability' [-Wimplicit-function-declaration]
+             CanIf_ConfirmPnAvailability(Transceiver);
+             ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:997:13: warning: nested extern declaration of 'CanIf_ConfirmPnAvailability' [-Wnested-externs]
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_CheckWakeFlag':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:2782:13: warning: implicit declaration of function 'CanIf_CheckTrcvWakeFlagIndication' [-Wimplicit-function-declaration]
+             CanIf_CheckTrcvWakeFlagIndication(Transceiver);
+             ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:2782:13: warning: nested extern declaration of 'CanIf_CheckTrcvWakeFlagIndication' [-Wnested-externs]
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_ClearTrcvWufFlag':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:3301:17: warning: implicit declaration of function 'CanIf_ClearTrcvWufFlagIndication' [-Wimplicit-function-declaration]
+                 CanIf_ClearTrcvWufFlagIndication(Transceiver);
+                 ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:3301:17: warning: nested extern declaration of 'CanIf_ClearTrcvWufFlagIndication' [-Wnested-externs]
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_WaitUs':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:3392:11: warning: 'CurrentTimerValue_o' is used uninitialized in this function [-Wuninitialized]
+         if(CurrentTimerValue_o == OldTimerValue)
+           ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c: In function 'CanTrcv_SetTransceiverMode_Dio':
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:3442:16: warning: 'CanTrcv_StateChangeTime_o' may be used uninitialized in this function [-Wmaybe-uninitialized]
+     DiffTime_o = (CurrentTime_o - StartTime_o) ;
+                ^
+Bsw\\source\\CanTrcv\\src\\CanTrcv.c:789:25: note: 'CanTrcv_StateChangeTime_o' was declared here
+     CanTrcv_Cfg_Tick_to CanTrcv_StateChangeTime_o;
+                         ^
+"
+Compiling Bsw\source\CanIf\CanIf_cfg.c
+Compiling Bsw\source\CanIf\CanIf_PBcfg.c
+Compiling Bsw\source\CanSM\CanSM_PBcfg.c
+Compiling Bsw\source\CanTp_PreCompile\CanTp_Cfg.c
+Compiling Infra\blsm\src\BLSM_CallOuts.c
+Compiling Infra\blsm\src\BLSM_Main.c
+Compiling Infra\blsm\src\BLSM_StayInBoot.c
+Compiling Infra\integration\bsw\src\CanIf_ControllerModeIndication_Integration.c
+b''
+Compiling Infra\integration\bsw\src\CanIf_RxIndication_Integration.c
+b''
+Compiling Infra\integration\bsw\src\CanIf_SetControllerMode_Integration.c
+b''
+Compiling Infra\integration\bsw\src\CanIf_Write_Integration.c
+b'Infra\\blsm\\src\\BLSM_CallOuts.c:43:28: fatal error: Can_GeneralTypes: No such file or directory
+ #include "Can_GeneralTypes"
+                            ^
+compilation terminated.
+'
+===================
+None
+===================
+scons: *** [output\objs\Infra\blsm\BLSM_CallOuts.o] Error 1
+b''
+b''
+b"Infra\\blsm\\src\\BLSM_Main.c: In function 'main':
+Infra\\blsm\\src\\BLSM_Main.c:79:1: warning: control reaches end of non-void function [-Wreturn-type]
+ }
+ ^
+"
+b''
+b''
+b''
+b''
+scons: building terminated because of errors.

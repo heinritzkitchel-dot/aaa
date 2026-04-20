@@ -1,0 +1,86 @@
+scons: done reading SConscript files.
+scons: Building targets ...
+Compiling Ecu\Platform\tc38x\MCAL_Gen\src\Port_PBcfg.c
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Irq\src\Can_17_McmCan_Irq.c
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Irq\src\Irq.c
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Port\src\Port.c
+Compiling Ecu\Platform\tc38x\MCAL_Modules\Spi\src\Spi.c
+b'Ecu\\Platform\\tc38x\\MCAL_Gen\\src\\Port_PBcfg.c:2486:5: warning: "/*" within comment [-Wcomment]
+     /* MISRA2012_RULE_10_3_JUSTIFICATION: The port IOCR registers has the
+ ^
+'
+b"Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:123:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR0_ISR, 0, IRQ_CAN0_SR0_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:160:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR1_ISR, 0, IRQ_CAN0_SR1_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:234:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR3_ISR, 0, IRQ_CAN0_SR3_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:272:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR4_ISR, 0, IRQ_CAN0_SR4_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:309:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR5_ISR, 0, IRQ_CAN0_SR5_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:348:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR6_ISR, 0, IRQ_CAN0_SR6_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:388:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR7_ISR, 0, IRQ_CAN0_SR7_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:427:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR8_ISR, 0, IRQ_CAN0_SR8_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:464:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR9_ISR, 0, IRQ_CAN0_SR9_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:502:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR10_ISR, 0, IRQ_CAN0_SR10_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:541:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR11_ISR, 0, IRQ_CAN0_SR11_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:579:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR12_ISR, 0, IRQ_CAN0_SR12_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:616:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR13_ISR, 0, IRQ_CAN0_SR13_PRIO)
+ ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Irq\\src\\Can_17_McmCan_Irq.c:693:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ IFX_INTERRUPT(CAN0SR15_ISR, 0, IRQ_CAN0_SR15_PRIO)
+ ^
+"
+b"In file included from output\\inc/Dma.h:1:0,
+                 from output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\inc\\Spi.h:57,
+                 from output\\inc/Spi.h:1,
+                 from Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\src\\Spi.c:48:
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\src\\Spi.c: In function 'Spi_lIsrDmaQspiRx':
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Dma\\inc\\Dma.h:695:30: error: 'ERROR_Dma_ChEnableHardwareTrigger_API_IS_NOT_SELECTED' undeclared (first use in this function)
+                             (ERROR_Dma_ChEnableHardwareTrigger_API_IS_NOT_SELECTED)
+                              ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\src\\Spi.c:6262:7: note: in expansion of macro 'Dma_ChEnableHardwareTrigger'
+       Dma_ChEnableHardwareTrigger(                                         \\
+       ^
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Dma\\inc\\Dma.h:695:30: note: each undeclared identifier is reported only once for each function it appears in
+                             (ERROR_Dma_ChEnableHardwareTrigger_API_IS_NOT_SELECTED)
+                              ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\src\\Spi.c:6262:7: note: in expansion of macro 'Dma_ChEnableHardwareTrigger'
+       Dma_ChEnableHardwareTrigger(                                         \\
+       ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\src\\Spi.c: In function 'Spi_lSetDmaTcs':
+output\\inc/..\\..\\Ecu\\Platform\\tc38x\\MCAL_Modules\\Dma\\inc\\Dma.h:695:30: error: 'ERROR_Dma_ChEnableHardwareTrigger_API_IS_NOT_SELECTED' undeclared (first use in this function)
+                             (ERROR_Dma_ChEnableHardwareTrigger_API_IS_NOT_SELECTED)
+                              ^
+Ecu\\Platform\\tc38x\\MCAL_Modules\\Spi\\src\\Spi.c:11034:3: note: in expansion of macro 'Dma_ChEnableHardwareTrigger'
+   Dma_ChEnableHardwareTrigger(DmaChannelNum);
+   ^
+"
+===================
+None
+===================
+scons: *** [output\objs\Ecu\Platform\tc38x\MCAL_Modules\Spi\Spi.o] Error 1
+b''
+b''
+scons: building terminated because of errors.

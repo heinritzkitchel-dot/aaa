@@ -1,0 +1,151 @@
+
+
+ 
+/*<VersionHead>
+ * This Configuration File is generated using versions (automatically filled in) as listed below.
+ *
+ * $Generator__: PduR  / AR42.10.0.0                Module Package Version
+ * $Editor_____: ISOLAR-A/B 9.1_9.1.0                Tool Version
+ * $Model______: 2.3.0.4                ECU Parameter Definition Version
+ *
+ 
+ </VersionHead>*/
+
+#ifndef PDUR_CFG_SYMBOLICNAMES_H
+#define PDUR_CFG_SYMBOLICNAMES_H
+
+/* Note: Module variant generation is done here, specifically to make below macros available on the inclusion of 
+ * PduR_memmap.h header file by other modules without PduR_Cfg.h inclusion */
+
+
+#define PDUR_VARIANT_PRE_COMPILE    (0)
+
+#define PDUR_VARIANT_POSTBUILD_SELECTABLE   (1)
+
+#if !defined(PDUR_CONFIGURATION_VARIANT)
+#define PDUR_CONFIGURATION_VARIANT    PDUR_VARIANT_PRE_COMPILE
+#endif /* PDUR_CONFIGURATION_VARIANT */
+
+
+
+
+/* For PduRRoutingTable: Symbolic Name reference are generated for Tx Paths and Rx paths
+For TxPaths:
+PduRConf_PduRSrcPdu_<shortname of PduRSrcPdu> will be used by module which gives PduR_<UpperLayer>Transmit request e.g Com,Dcm,Up-Cdd
+PduRConf_PduRDestPdu_<shortname of PduRDestPdu> will be used by module which gives PduR_<LowerLayer>TxConfirmation callback e.g CanIf,CanTp,Low-Cdd
+
+For RxPaths:
+PduRConf_PduRSrcPdu_<shortname of PduRSrcPdu> will be used by module which gives PduR_<LowerLayer>RxIndication callback e.g CanIf,CanTp,Low-Cdd */
+
+#define PduRConf_PduRSrcPdu_Src_CanTp2Dcm_0x7DF    18
+#define PduRConf_PduRDestPdu_Dest_CanTp2Dcm_0x7DF  0
+
+#define PduRConf_PduRSrcPdu_Src_CanTp2Dcm_0x7E7    19
+#define PduRConf_PduRDestPdu_Dest_CanTp2Dcm_0x7E7  1
+
+#define PduRConf_PduRSrcPdu_Src_Dcm2CanTp_0x7EF    12
+#define PduRConf_PduRDestPdu_Dst_Dcm2CanTp_0x7EF  0
+
+#define PduRConf_PduRSrcPdu_FlowControl_USDT_Resp_BootMode_From_ECP_E_ECP_E_PCB_Controller_Dcm2PduR    0
+#define PduRConf_PduRDestPdu_FlowControl_USDT_Resp_BootMode_From_ECP_E_ECP_E_PCB_Controller_PduR2CanTp  1
+
+#define PduRConf_PduRSrcPdu_FlowControl_USDT_Resp_BootMode_From_ECP_E_FD_ECP_E_PCB_Controller_Dcm2PduR    1
+#define PduRConf_PduRDestPdu_FlowControl_USDT_Resp_BootMode_From_ECP_E_FD_ECP_E_PCB_Controller_PduR2CanTp  2
+
+#define PduRConf_PduRSrcPdu_Func_USDT_Req_to_All_F_ONSTAR_ECP_E_PCB_Controller_CanTp2PduR    0
+#define PduRConf_PduRDestPdu_Func_USDT_Req_to_All_F_ONSTAR_ECP_E_PCB_Controller_PduR2Dcm  2
+
+#define PduRConf_PduRSrcPdu_Func_USDT_Req_to_All_F_TestTool2_ECP_E_PCB_Controller_CanTp2PduR    1
+#define PduRConf_PduRDestPdu_Func_USDT_Req_to_All_F_TestTool2_ECP_E_PCB_Controller_PduR2Dcm  3
+
+#define PduRConf_PduRSrcPdu_Func_USDT_Req_to_All_F_TestTool4_ECP_E_PCB_Controller_CanTp2PduR    2
+#define PduRConf_PduRDestPdu_Func_USDT_Req_to_All_F_TestTool4_ECP_E_PCB_Controller_PduR2Dcm  4
+
+#define PduRConf_PduRSrcPdu_Func_USDT_Req_to_All_F_TestTool5_ECP_E_PCB_Controller_CanTp2PduR    3
+#define PduRConf_PduRDestPdu_Func_USDT_Req_to_All_F_TestTool5_ECP_E_PCB_Controller_PduR2Dcm  5
+
+#define PduRConf_PduRSrcPdu_Func_USDT_Req_to_All_F_TestTool6_ECP_E_PCB_Controller_CanTp2PduR    4
+#define PduRConf_PduRDestPdu_Func_USDT_Req_to_All_F_TestTool6_ECP_E_PCB_Controller_PduR2Dcm  6
+
+#define PduRConf_PduRSrcPdu_Func_USDT_Req_to_All_F_TestTool_ECP_E_PCB_Controller_CanTp2PduR    5
+#define PduRConf_PduRDestPdu_Func_USDT_Req_to_All_F_TestTool_ECP_E_PCB_Controller_PduR2Dcm  7
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Req_BootMode_To_ECP_E_ECP_E_PCB_Controller_CanTp2PduR    6
+#define PduRConf_PduRDestPdu_Phy_USDT_Req_BootMode_To_ECP_E_ECP_E_PCB_Controller_PduR2Dcm  8
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Req_BootMode_To_ECP_E_FD_ECP_E_PCB_Controller_CanTp2PduR    7
+#define PduRConf_PduRDestPdu_Phy_USDT_Req_BootMode_To_ECP_E_FD_ECP_E_PCB_Controller_PduR2Dcm  9
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Req_to_ECP_MC_F_ONSTAR_ECP_E_PCB_Controller_CanTp2PduR    8
+#define PduRConf_PduRDestPdu_Phy_USDT_Req_to_ECP_MC_F_ONSTAR_ECP_E_PCB_Controller_PduR2Dcm  10
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool2_ECP_E_PCB_Controller_CanTp2PduR    9
+#define PduRConf_PduRDestPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool2_ECP_E_PCB_Controller_PduR2Dcm  11
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool2_FD_ECP_E_PCB_Controller_CanTp2PduR    10
+#define PduRConf_PduRDestPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool2_FD_ECP_E_PCB_Controller_PduR2Dcm  12
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool4_ECP_E_PCB_Controller_CanTp2PduR    11
+#define PduRConf_PduRDestPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool4_ECP_E_PCB_Controller_PduR2Dcm  13
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool4_FD_ECP_E_PCB_Controller_CanTp2PduR    12
+#define PduRConf_PduRDestPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool4_FD_ECP_E_PCB_Controller_PduR2Dcm  14
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool5_ECP_E_PCB_Controller_CanTp2PduR    13
+#define PduRConf_PduRDestPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool5_ECP_E_PCB_Controller_PduR2Dcm  15
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool5_FD_ECP_E_PCB_Controller_CanTp2PduR    14
+#define PduRConf_PduRDestPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool5_FD_ECP_E_PCB_Controller_PduR2Dcm  16
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool6_ECP_E_PCB_Controller_CanTp2PduR    15
+#define PduRConf_PduRDestPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool6_ECP_E_PCB_Controller_PduR2Dcm  17
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool_ECP_E_PCB_Controller_CanTp2PduR    16
+#define PduRConf_PduRDestPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool_ECP_E_PCB_Controller_PduR2Dcm  18
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool_FD_ECP_E_PCB_Controller_CanTp2PduR    17
+#define PduRConf_PduRDestPdu_Phy_USDT_Req_to_ECP_MC_F_TestTool_FD_ECP_E_PCB_Controller_PduR2Dcm  19
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Resp_F_ECP_MC_To_ONSTAR_ECP_E_PCB_Controller_Dcm2PduR    2
+#define PduRConf_PduRDestPdu_Phy_USDT_Resp_F_ECP_MC_To_ONSTAR_ECP_E_PCB_Controller_PduR2CanTp  3
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool2_ECP_E_PCB_Controller_Dcm2PduR    3
+#define PduRConf_PduRDestPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool2_ECP_E_PCB_Controller_PduR2CanTp  4
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool2_FD_ECP_E_PCB_Controller_Dcm2PduR    4
+#define PduRConf_PduRDestPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool2_FD_ECP_E_PCB_Controller_PduR2CanTp  5
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool4_ECP_E_PCB_Controller_Dcm2PduR    5
+#define PduRConf_PduRDestPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool4_ECP_E_PCB_Controller_PduR2CanTp  6
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool4_FD_ECP_E_PCB_Controller_Dcm2PduR    6
+#define PduRConf_PduRDestPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool4_FD_ECP_E_PCB_Controller_PduR2CanTp  7
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool5_ECP_E_PCB_Controller_Dcm2PduR    7
+#define PduRConf_PduRDestPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool5_ECP_E_PCB_Controller_PduR2CanTp  8
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool5_FD_ECP_E_PCB_Controller_Dcm2PduR    8
+#define PduRConf_PduRDestPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool5_FD_ECP_E_PCB_Controller_PduR2CanTp  9
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool6_ECP_E_PCB_Controller_Dcm2PduR    9
+#define PduRConf_PduRDestPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool6_ECP_E_PCB_Controller_PduR2CanTp  10
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool_ECP_E_PCB_Controller_Dcm2PduR    10
+#define PduRConf_PduRDestPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool_ECP_E_PCB_Controller_PduR2CanTp  11
+
+#define PduRConf_PduRSrcPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool_FD_ECP_E_PCB_Controller_Dcm2PduR    11
+#define PduRConf_PduRDestPdu_Phy_USDT_Resp_F_ECP_MC_To_TestTool_FD_ECP_E_PCB_Controller_PduR2CanTp  12
+
+#define PduRConf_PduRSrcPdu_USDT_OBD_Functional_Request_ECP_E_PCB_Controller_CanTp2PduR    20
+#define PduRConf_PduRDestPdu_USDT_OBD_Functional_Request_ECP_E_PCB_Controller_PduR2Dcm  20
+
+#define PduRConf_PduRSrcPdu_USDT_Req_to_ECP_MC_OBD_ECP_E_PCB_Controller_CanTp2PduR    21
+#define PduRConf_PduRDestPdu_USDT_Req_to_ECP_MC_OBD_ECP_E_PCB_Controller_PduR2Dcm  21
+
+#define PduRConf_PduRSrcPdu_USDT_Resp_From_ECP_MC_OBD_ECP_E_PCB_Controller_Dcm2PduR    13
+#define PduRConf_PduRDestPdu_USDT_Resp_From_ECP_MC_OBD_ECP_E_PCB_Controller_PduR2CanTp  13
+
+
+
+
+#endif /* PDUR_CFG_SYMBOLICNAMES_H */
